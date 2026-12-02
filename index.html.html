@@ -5,12 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Love Cheese — Cabang Pasar Jambu Dua, Bogor | Cheesecuit Lumer Viral</title>
   <meta name="description" content="Cheesecuit lumer viral Blok M kini hadir di Pasar Jambu Dua, Bogor! Cream cheese lembut manis-gurih pas, biskuit renyah, topping melimpah mulai Rp30.000-an." />
-
   <!-- Google Fonts: Fredoka & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
   <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -39,7 +37,6 @@
       }
     }
   </script>
-
   <style>
     /* Gaya dasar & kustomisasi lembut */
     body {
@@ -48,11 +45,9 @@
       font-family: 'Plus Jakarta Sans', sans-serif;
       overflow-x: hidden;
     }
-
     h1, h2, h3, h4, .font-fredoka {
       font-family: 'Fredoka', sans-serif;
     }
-
     /* Animasi melayang lembut untuk ilustrasi Hero */
     @keyframes floatSlow {
       0%, 100% { transform: translateY(0px) rotate(0deg); }
@@ -68,7 +63,6 @@
     .animate-float-delay {
       animation: floatReverse 5s ease-in-out infinite;
     }
-
     /* Custom scrollbar lembut */
     ::-webkit-scrollbar {
       width: 8px;
@@ -84,7 +78,6 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #F4B41A;
     }
-
     /* Pola bintik halus di hero */
     .bg-cheese-dots {
       background-image: radial-gradient(#F4B41A 1.2px, transparent 1.2px);
@@ -92,8 +85,7 @@
     }
   </style>
 </head>
-<body class="antialiased selection:bg-cheddar selection:text-cocoa">
-
+<body class="antialiased selection:bg-cheddar selection:text-cocoa pb-20 sm:pb-0">
   <!-- ==================== 1. NAVIGATION BAR ==================== -->
   <header class="sticky top-0 z-40 bg-vanilla/90 backdrop-blur-md border-b border-cocoa/10 transition-all">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -115,7 +107,6 @@
             <span class="text-[11px] font-semibold text-cocoaLight tracking-wide">Pasar Jambu Dua • Bogor</span>
           </div>
         </a>
-
         <!-- Menu Navigasi Desktop -->
         <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-cocoa/85">
           <a href="#tentang-kami" class="hover:text-crimson transition-colors">Tentang Kami</a>
@@ -123,7 +114,6 @@
           <a href="#kuis-rasa" class="hover:text-crimson transition-colors">Kuis Rasa</a>
           <a href="#lokasi-jambu-dua" class="hover:text-crimson transition-colors">Lokasi Jambu Dua</a>
         </nav>
-
         <!-- Tombol Keranjang & Mobile Hamburger -->
         <div class="flex items-center gap-2.5">
           <button
@@ -137,7 +127,6 @@
             <span>Keranjang (<span id="nav-cart-count">0</span>)</span>
             <span id="nav-cart-dot" class="hidden absolute -top-1 -right-1 w-3.5 h-3.5 bg-crimson rounded-full border-2 border-vanilla animate-ping"></span>
           </button>
-
           <!-- Mobile Menu Button -->
           <button
             id="mobile-menu-btn"
@@ -151,7 +140,6 @@
           </button>
         </div>
       </div>
-
       <!-- Mobile Dropdown Menu -->
       <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-cocoa/10 space-y-2">
         <a href="#tentang-kami" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-cocoa hover:bg-softcream">Tentang Kami</a>
@@ -161,14 +149,12 @@
       </div>
     </div>
   </header>
-
   <!-- ==================== HERO SECTION ==================== -->
   <section class="relative overflow-hidden pt-8 pb-16 sm:pt-12 sm:pb-24">
     <!-- Dekorasi latar belakang -->
     <div class="absolute inset-0 bg-cheese-dots opacity-35 pointer-events-none"></div>
     <div class="absolute -top-24 -right-24 w-96 h-96 bg-cheddar/20 rounded-full blur-3xl pointer-events-none"></div>
     <div class="absolute bottom-0 -left-24 w-80 h-80 bg-crimson/10 rounded-full blur-3xl pointer-events-none"></div>
-
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
         
@@ -181,17 +167,14 @@
               Hype Blok M Kini di Bogor • Cabang Pasar Jambu Dua
             </span>
           </div>
-
           <!-- Headline -->
           <h1 class="font-fredoka text-3xl sm:text-5xl lg:text-[52px] font-bold text-cocoa leading-[1.15] mb-5">
             Cheesecuit Lumer Viral Blok M, Sekarang Mampir di <span class="text-crimson underline decoration-cheddar decoration-4 underline-offset-4">Pasar Jambu Dua!</span>
           </h1>
-
           <!-- Sub-headline -->
           <p class="text-base sm:text-lg text-cocoaLight leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
             Sensasi cream cheese lembut yang manis-gurihnya pas, berpadu biskuit renyah dan topping melimpah dalam tiap suapan. <strong class="text-cocoa font-semibold">Dessert enak gak perlu mahal</strong>—pas banget buat teman healing sore atau oleh-oleh khas Bogor.
           </p>
-
           <!-- Tombol CTA -->
           <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
             <a
@@ -203,7 +186,6 @@
                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
             </a>
-
             <a
               href="#kuis-rasa"
               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-softcream hover:bg-cheddar/25 border-2 border-cocoa/15 text-cocoa font-bold text-base px-6 py-3.5 rounded-2xl transition-all"
@@ -211,83 +193,42 @@
               <span>🎯 Cek Kuis: Cocoknya Rasa Apa?</span>
             </a>
           </div>
-
           <!-- Mini Trust Bar -->
           <div class="mt-8 pt-6 border-t border-cocoa/10 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-cocoaLight">
             <span class="flex items-center gap-1.5">⭐ 4.9/5 Favorit Pencinta Keju</span>
-            <span class="flex items-center gap-1.5">💰 Mulai Rp30.000-an</span>
+            <span class="flex items-center gap-1.5">💰 Mulai Rp25.000-an</span>
             <span class="flex items-center gap-1.5">🛵 Siap Kirim Instan Bogor</span>
           </div>
         </div>
-
-        <!-- Kolom Visual Hero Estetik (Ilustrasi SVG Berlapis Cheesecuit Lumer) -->
+        <!-- Kolom Visual Hero Estetik (Foto Asli Cheesecuit Lumer) -->
         <div class="lg:col-span-5 flex justify-center">
           <div class="relative w-full max-w-md">
             
             <!-- Kartu Utama Visual Produk -->
-            <div class="bg-softcream border-2 border-cheddar/50 rounded-3xl p-6 sm:p-8 shadow-playful relative">
+            <div class="bg-softcream border-2 border-cheddar/50 rounded-3xl p-4 sm:p-5 shadow-playful relative">
               <!-- Label Best Seller -->
-              <div class="absolute -top-3.5 left-6 bg-crimson text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow-md flex items-center gap-1.5">
+              <div class="absolute -top-3.5 left-6 z-20 bg-crimson text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow-md flex items-center gap-1.5">
                 <span>❤️</span> Most Wanted di Bogor
               </div>
-
-              <!-- Ilustrasi SVG Layer Cheesecuit Lumer -->
-              <div class="animate-float my-2">
-                <svg viewBox="0 0 360 280" class="w-full h-auto drop-shadow-md" xmlns="http://www.w3.org/2000/svg">
-                  <!-- Piring / Alas Dessert -->
-                  <ellipse cx="180" cy="242" rx="145" ry="22" fill="#EBD8B7" />
-                  <ellipse cx="180" cy="238" rx="130" ry="16" fill="#FFFDF7" />
-
-                  <!-- Kotak Transparan / Wadah Cheesecuit -->
-                  <rect x="65" y="105" width="230" height="128" rx="22" fill="#FFFFFF" fill-opacity="0.7" stroke="#E5CFA8" stroke-width="3" />
-
-                  <!-- Layer 1: Dasar Biskuit Renyah -->
-                  <rect x="73" y="196" width="214" height="28" rx="10" fill="#C98A4B" />
-                  <circle cx="95" cy="210" r="2.5" fill="#8C5420" />
-                  <circle cx="130" cy="206" r="2.5" fill="#8C5420" />
-                  <circle cx="175" cy="212" r="2.5" fill="#8C5420" />
-                  <circle cx="220" cy="207" r="2.5" fill="#8C5420" />
-                  <circle cx="260" cy="211" r="2.5" fill="#8C5420" />
-
-                  <!-- Layer 2: Cream Cheese Lumer Tebal -->
-                  <rect x="73" y="156" width="214" height="42" rx="8" fill="#FFF8E7" />
-
-                  <!-- Layer 3: Biskuit Tengah -->
-                  <rect x="73" y="136" width="214" height="22" rx="8" fill="#D6995C" />
-                  <circle cx="110" cy="147" r="2" fill="#8C5420" />
-                  <circle cx="160" cy="147" r="2" fill="#8C5420" />
-                  <circle cx="210" cy="147" r="2" fill="#8C5420" />
-                  <circle cx="250" cy="147" r="2" fill="#8C5420" />
-
-                  <!-- Layer 4: Lelehan Cream Cheese Atas & Tetesan Lumer -->
-                  <path d="M68 112 C68 96, 292 96, 292 112 L292 136 C282 136, 280 154, 270 154 C260 154, 258 136, 246 136 C234 136, 232 162, 220 162 C208 162, 206 136, 192 136 C178 136, 176 150, 164 150 C152 150, 150 136, 134 136 C118 136, 116 158, 104 158 C92 158, 90 136, 68 136 Z" fill="#FFFDF5" stroke="#F4B41A" stroke-width="2.5" />
-
-                  <!-- Taburan Parutan Keju Cheddar Melimpah -->
-                  <g fill="#F4B41A">
-                    <rect x="100" y="92" width="26" height="6" rx="3" transform="rotate(-12 100 92)" />
-                    <rect x="135" y="86" width="28" height="6" rx="3" transform="rotate(8 135 86)" />
-                    <rect x="172" y="88" width="25" height="6" rx="3" transform="rotate(-6 172 88)" />
-                    <rect x="208" y="85" width="28" height="6" rx="3" transform="rotate(14 208 85)" />
-                    <rect x="238" y="94" width="24" height="6" rx="3" transform="rotate(-10 238 94)" />
-                    <rect x="118" y="102" width="26" height="6" rx="3" transform="rotate(5 118 102)" />
-                    <rect x="155" y="100" width="28" height="6" rx="3" transform="rotate(-9 155 100)" />
-                    <rect x="195" y="101" width="26" height="6" rx="3" transform="rotate(7 195 101)" />
-                  </g>
-
-                  <!-- Biskuit Biscoff / Karamel Utuh Tertancap di Atas -->
-                  <g transform="translate(152, 42) rotate(-8)">
-                    <rect x="0" y="0" width="56" height="44" rx="8" fill="#B56527" stroke="#8A4714" stroke-width="2.5" />
-                    <rect x="6" y="6" width="44" height="32" rx="4" fill="none" stroke="#E09B5C" stroke-width="1.5" stroke-dasharray="3 2" />
-                    <text x="28" y="26" text-anchor="middle" fill="#FFFDF7" font-family="Fredoka, sans-serif" font-size="10" font-weight="bold">LOVE</text>
-                  </g>
-
-                  <!-- Aksen Hati Merah Menggemaskan -->
-                  <path d="M268 58 C268 52, 276 52, 276 58 C276 52, 284 52, 284 58 C284 65, 276 70, 276 70 C276 70, 268 65, 268 58 Z" fill="#D92B3A" />
-                  <path d="M82 68 C82 63, 88 63, 88 68 C88 63, 94 63, 94 68 C94 74, 88 78, 88 78 C88 78, 82 74, 82 68 Z" fill="#D92B3A" />
-                </svg>
+              <!-- Foto Asli Kue Cheesecuit Lumer -->
+              <div class="relative rounded-2xl overflow-hidden aspect-[4/3] mb-4 border border-cocoa/10 shadow-sm group">
+                <img
+                  src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=85"
+                  onerror="handleImgError(this, 'Cheesecuit Lumer Love Cheese')"
+                  alt="Cheesecuit Lumer Viral Love Cheese dengan Topping Melimpah"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-cocoa/70 via-transparent to-transparent"></div>
+                <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-white">
+                  <span class="text-xs font-bold bg-cocoa/80 backdrop-blur-xs px-3 py-1 rounded-full border border-white/15">
+                    🧀 Lapisan Cream Cheese Tebal
+                  </span>
+                  <span class="text-xs font-bold bg-cheddar text-cocoa px-2.5 py-1 rounded-full shadow-xs">
+                    Fresh Daily
+                  </span>
+                </div>
               </div>
-
-              <!-- Info Ringkas di Bawah Ilustrasi -->
+              <!-- Info Ringkas di Bawah Foto -->
               <div class="bg-vanilla rounded-2xl p-4 border border-cocoa/10 flex items-center justify-between gap-3">
                 <div>
                   <p class="font-fredoka font-bold text-cocoa text-lg leading-tight">Lotus Biscoff & Double Cheese</p>
@@ -295,27 +236,23 @@
                 </div>
                 <div class="text-right shrink-0">
                   <span class="text-[11px] font-semibold text-cocoaLight block">Mulai</span>
-                  <span class="font-fredoka font-bold text-crimson text-xl">Rp30rb</span>
+                  <span class="font-fredoka font-bold text-crimson text-xl">Rp25rb</span>
                 </div>
               </div>
             </div>
-
             <!-- Badge Melayang Kanan Bawah -->
-            <div class="animate-float-delay hidden sm:flex items-center gap-2.5 bg-cocoa text-vanilla px-4 py-3 rounded-2xl shadow-lg absolute -bottom-5 -right-4">
+            <div class="animate-float-delay hidden sm:flex items-center gap-2.5 bg-cocoa text-vanilla px-4 py-3 rounded-2xl shadow-lg absolute -bottom-5 -right-4 z-20">
               <span class="text-2xl">❄️</span>
               <div class="text-xs">
                 <p class="font-bold text-cheddar">Fresh Chilled Daily</p>
                 <p class="text-vanilla/80">Lumer tanpa bikin enek</p>
               </div>
             </div>
-
           </div>
         </div>
-
       </div>
     </div>
   </section>
-
   <!-- ==================== 2. VALUE PROPOSITION ==================== -->
   <section class="py-16 sm:py-20 bg-softcream/70 border-y border-cocoa/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -331,7 +268,6 @@
           Diracik khusus dengan takaran pas agar setiap lapisan memberikan kebahagiaan di suapan pertama hingga terakhir.
         </p>
       </div>
-
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         <!-- Kartu 1 -->
         <div class="bg-vanilla rounded-3xl p-6 border border-cocoa/10 shadow-card hover:-translate-y-1.5 transition-transform">
@@ -345,7 +281,6 @@
             Tekstur lembut dengan keseimbangan manis dan gurih yang bikin nagih sampai dasar kotak.
           </p>
         </div>
-
         <!-- Kartu 2 -->
         <div class="bg-vanilla rounded-3xl p-6 border border-cocoa/10 shadow-card hover:-translate-y-1.5 transition-transform">
           <div class="w-12 h-12 rounded-2xl bg-crimson/15 flex items-center justify-center text-2xl mb-4">
@@ -358,7 +293,6 @@
             Parutan keju, remahan biskuit, saus cokelat, dan buah yang terasa di tiap gigitan.
           </p>
         </div>
-
         <!-- Kartu 3 -->
         <div class="bg-vanilla rounded-3xl p-6 border border-cocoa/10 shadow-card hover:-translate-y-1.5 transition-transform">
           <div class="w-12 h-12 rounded-2xl bg-cheddar/25 flex items-center justify-center text-2xl mb-4">
@@ -368,10 +302,9 @@
             Harga Ramah Dompet
           </h3>
           <p class="text-sm text-cocoaLight leading-relaxed">
-            Mulai Rp30.000-an, nikmatnya worth every spoon buat mahasiswa, pekerja, hingga keluarga.
+            Mulai Rp25.000-an, nikmatnya worth every spoon buat mahasiswa, pekerja, hingga keluarga.
           </p>
         </div>
-
         <!-- Kartu 4 -->
         <div class="bg-vanilla rounded-3xl p-6 border border-cocoa/10 shadow-card hover:-translate-y-1.5 transition-transform">
           <div class="w-12 h-12 rounded-2xl bg-crimson/15 flex items-center justify-center text-2xl mb-4">
@@ -385,82 +318,196 @@
           </p>
         </div>
       </div>
-
     </div>
   </section>
-
   <!-- ==================== 3. KATALOG MENU & PANDUAN UKURAN ==================== -->
   <section id="menu-cheesecuit" class="py-16 sm:py-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
-      <!-- Header Section -->
-      <div class="text-center max-w-3xl mx-auto mb-12">
-        <span class="inline-block text-xs font-bold uppercase tracking-wider text-cocoa bg-cheddar/30 px-3.5 py-1.5 rounded-full mb-3">
-          Katalog Menu Cabang Bogor
+      <!-- Judul Section -->
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-crimson bg-crimson/10 px-3.5 py-1.5 rounded-full mb-3">
+          Katalog Menu Lengkap
         </span>
         <h2 class="font-fredoka text-3xl sm:text-4xl font-bold text-cocoa">
           Pilih Ukuran & Varian Favoritmu
         </h2>
         <p class="text-cocoaLight mt-2.5 text-sm sm:text-base">
-          Tersedia berbagai ukuran kotak sesuai mood kamu—dari porsi self-reward kilat sampai ukuran jumbo buat sharing!
+          Tersedia ukuran Mini untuk ngemil cepat hingga ukuran Big untuk dibagi bareng orang tersayang.
         </p>
       </div>
-
-      <!-- Panduan Ukuran Kotak -->
+      <!-- Panduan Ukuran Kotak dengan Foto Asli & Perbandingan Skala Nyata -->
       <div class="bg-softcream rounded-3xl p-5 sm:p-7 border border-cocoa/10 mb-12">
-        <div class="flex items-center gap-2 mb-4">
-          <span class="text-xl">📏</span>
-          <h3 class="font-fredoka text-xl font-bold text-cocoa">Panduan Ukuran Kotak Cheesecuit</h3>
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+          <div class="flex items-center gap-2.5">
+            <span class="text-2xl">📏</span>
+            <div>
+              <h3 class="font-fredoka text-xl sm:text-2xl font-bold text-cocoa">Panduan Ukuran Kotak & Skala Asli</h3>
+              <p class="text-xs text-cocoaLight">Visual foto asli kue dalam box bening sesuai perbandingan dimensi nyata</p>
+            </div>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-bold bg-vanilla border border-cocoa/10 px-3 py-1.5 rounded-xl text-cocoa self-start sm:self-auto">
+            🥄 Patokan sendok dessert standar (±15 cm)
+          </span>
         </div>
 
+        <!-- Visual Perbandingan Skala 3 Ukuran Berdampingan (Foto Asli Kue di Dalam Box Proporsional) -->
+        <div class="bg-vanilla rounded-2xl p-4 sm:p-6 border border-cocoa/10 mb-6">
+          <p class="text-xs font-bold uppercase tracking-wider text-cocoaLight text-center mb-4">
+            Perbandingan Skala Box Asli (Mini vs Regular vs Big)
+          </p>
+          <div class="flex flex-wrap items-end justify-center gap-6 sm:gap-10 py-2">
+            <!-- Skala Mini 8 x 8 cm -->
+            <div class="flex flex-col items-center">
+              <div class="relative w-24 h-24 rounded-2xl overflow-hidden border-2 border-cocoa/25 shadow-md bg-softcream group">
+                <img
+                  src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=400&q=80"
+                  onerror="handleImgError(this, 'Mini 8x8 cm')"
+                  alt="Ukuran Mini 8 x 8 cm"
+                  class="w-full h-full object-cover"
+                />
+                <div class="absolute inset-0 ring-4 ring-inset ring-white/40 rounded-2xl pointer-events-none"></div>
+                <span class="absolute bottom-1.5 inset-x-1.5 bg-cocoa/85 text-vanilla text-[10px] font-bold text-center py-0.5 rounded-md">
+                  8 × 8 cm
+                </span>
+              </div>
+              <span class="font-fredoka font-bold text-sm text-cocoa mt-2">Mini</span>
+              <span class="text-xs font-extrabold text-crimson">Rp25.000</span>
+            </div>
+
+            <!-- Skala Regular 16 x 7 cm -->
+            <div class="flex flex-col items-center">
+              <div class="relative w-44 h-24 rounded-2xl overflow-hidden border-2 border-cheddar shadow-md bg-softcream group">
+                <img
+                  src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=600&q=80"
+                  onerror="handleImgError(this, 'Regular 16x7 cm')"
+                  alt="Ukuran Regular 16 x 7 cm"
+                  class="w-full h-full object-cover"
+                />
+                <div class="absolute inset-0 ring-4 ring-inset ring-white/40 rounded-2xl pointer-events-none"></div>
+                <span class="absolute top-1.5 right-1.5 bg-cheddar text-cocoa text-[9px] font-extrabold px-2 py-0.5 rounded-full">
+                  Terlaris
+                </span>
+                <span class="absolute bottom-1.5 left-1/2 -translate-x-1/2 bg-cocoa/85 text-vanilla text-[10px] font-bold px-2.5 py-0.5 rounded-md whitespace-nowrap">
+                  16 × 7 cm (2× Mini)
+                </span>
+              </div>
+              <span class="font-fredoka font-bold text-sm text-cocoa mt-2">Regular</span>
+              <span class="text-xs font-extrabold text-crimson">Rp30.000</span>
+            </div>
+
+            <!-- Skala Big 20 x 10 cm -->
+            <div class="flex flex-col items-center">
+              <div class="relative w-56 h-32 rounded-2xl overflow-hidden border-2 border-crimson/60 shadow-md bg-softcream group">
+                <img
+                  src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80"
+                  onerror="handleImgError(this, 'Big 20x10 cm')"
+                  alt="Ukuran Big 20 x 10 cm"
+                  class="w-full h-full object-cover"
+                />
+                <div class="absolute inset-0 ring-4 ring-inset ring-white/40 rounded-2xl pointer-events-none"></div>
+                <span class="absolute top-1.5 right-1.5 bg-crimson text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full">
+                  Jumbo Sharing
+                </span>
+                <span class="absolute bottom-1.5 left-1/2 -translate-x-1/2 bg-cocoa/85 text-vanilla text-[10px] font-bold px-2.5 py-0.5 rounded-md whitespace-nowrap">
+                  20 × 10 cm (Porsi Geng)
+                </span>
+              </div>
+              <span class="font-fredoka font-bold text-sm text-cocoa mt-2">Big</span>
+              <span class="text-xs font-extrabold text-crimson">Rp45.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Kartu Detail Ukuran dengan Foto Asli -->
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <!-- Mini -->
           <div class="bg-vanilla rounded-2xl p-4 border border-cocoa/10 flex flex-col justify-between">
             <div>
-              <div class="flex items-center justify-between gap-2 mb-1">
-                <span class="font-fredoka font-bold text-lg text-cocoa">Mini <span class="text-xs font-sans font-normal text-cocoaLight">(8 x 8 cm)</span></span>
-                <span class="bg-cheddar/30 text-cocoa font-bold text-xs px-2.5 py-1 rounded-lg">Rp30.000</span>
+              <div class="relative h-28 rounded-xl overflow-hidden mb-3 border border-cocoa/10">
+                <img
+                  src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=500&q=80"
+                  onerror="handleImgError(this, 'Cheesecuit Mini')"
+                  alt="Cheesecuit Ukuran Mini 8x8 cm"
+                  class="w-full h-full object-cover"
+                />
+                <span class="absolute bottom-2 left-2 bg-cocoa/80 text-vanilla text-[10px] font-bold px-2 py-0.5 rounded-md">
+                  Box Persegi 8 × 8 cm
+                </span>
               </div>
-              <p class="text-xs text-cocoaLight leading-relaxed mt-1.5">Porsi pas buat self-reward kilat di sela aktivitas.</p>
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="font-fredoka font-bold text-lg text-cocoa">Mini</span>
+                <span class="bg-cheddar/30 text-cocoa font-bold text-xs px-2.5 py-1 rounded-lg">Rp25.000</span>
+              </div>
+              <p class="text-xs text-cocoaLight leading-relaxed mt-1">Porsi pas buat self-reward kilat di sela aktivitas.</p>
             </div>
           </div>
-
           <!-- Regular -->
           <div class="bg-vanilla rounded-2xl p-4 border-2 border-cheddar relative flex flex-col justify-between">
-            <span class="absolute -top-2.5 right-3 bg-cheddar text-cocoa text-[10px] font-bold px-2.5 py-0.5 rounded-full">Paling Laris</span>
+            <span class="absolute -top-2.5 right-3 z-10 bg-cheddar text-cocoa text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-2xs">Paling Laris</span>
             <div>
-              <div class="flex items-center justify-between gap-2 mb-1">
-                <span class="font-fredoka font-bold text-lg text-cocoa">Regular <span class="text-xs font-sans font-normal text-cocoaLight">(16 x 7 cm)</span></span>
-                <span class="bg-cheddar text-cocoa font-bold text-xs px-2.5 py-1 rounded-lg">Rp38.000</span>
+              <div class="relative h-28 rounded-xl overflow-hidden mb-3 border border-cocoa/10">
+                <img
+                  src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=500&q=80"
+                  onerror="handleImgError(this, 'Cheesecuit Regular')"
+                  alt="Cheesecuit Ukuran Regular 16x7 cm"
+                  class="w-full h-full object-cover"
+                />
+                <span class="absolute bottom-2 left-2 bg-cocoa/80 text-vanilla text-[10px] font-bold px-2 py-0.5 rounded-md">
+                  Box Persegi Panjang 16 × 7 cm
+                </span>
               </div>
-              <p class="text-xs text-cocoaLight leading-relaxed mt-1.5">Ukuran andalan yang paling sering diborong buat nemenin me time.</p>
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="font-fredoka font-bold text-lg text-cocoa">Regular</span>
+                <span class="bg-cheddar text-cocoa font-bold text-xs px-2.5 py-1 rounded-lg">Rp30.000</span>
+              </div>
+              <p class="text-xs text-cocoaLight leading-relaxed mt-1">Ukuran andalan yang paling sering diborong buat nemenin me time.</p>
             </div>
           </div>
-
           <!-- Big -->
           <div class="bg-vanilla rounded-2xl p-4 border border-cocoa/10 flex flex-col justify-between">
             <div>
-              <div class="flex items-center justify-between gap-2 mb-1">
-                <span class="font-fredoka font-bold text-lg text-cocoa">Big <span class="text-xs font-sans font-normal text-cocoaLight">(20 x 10 cm)</span></span>
-                <span class="bg-cheddar/30 text-cocoa font-bold text-xs px-2.5 py-1 rounded-lg">Rp60.000</span>
+              <div class="relative h-28 rounded-xl overflow-hidden mb-3 border border-cocoa/10">
+                <img
+                  src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=80"
+                  onerror="handleImgError(this, 'Cheesecuit Big')"
+                  alt="Cheesecuit Ukuran Big 20x10 cm"
+                  class="w-full h-full object-cover"
+                />
+                <span class="absolute bottom-2 left-2 bg-cocoa/80 text-vanilla text-[10px] font-bold px-2 py-0.5 rounded-md">
+                  Box Jumbo 20 × 10 cm
+                </span>
               </div>
-              <p class="text-xs text-cocoaLight leading-relaxed mt-1.5">Porsi jumbo buat sharing bareng geng atau hampers spesial.</p>
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="font-fredoka font-bold text-lg text-cocoa">Big</span>
+                <span class="bg-cheddar/30 text-cocoa font-bold text-xs px-2.5 py-1 rounded-lg">Rp45.000</span>
+              </div>
+              <p class="text-xs text-cocoaLight leading-relaxed mt-1">Porsi jumbo buat sharing bareng geng atau hampers spesial.</p>
             </div>
           </div>
-
           <!-- Mochi Cheesecake -->
           <div class="bg-vanilla rounded-2xl p-4 border border-crimson/30 flex flex-col justify-between">
             <div>
+              <div class="relative h-28 rounded-xl overflow-hidden mb-3 border border-cocoa/10">
+                <img
+                  src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=500&q=80"
+                  onerror="handleImgError(this, 'Mochi Cheesecake')"
+                  alt="Mochi Cheesecake Spesial"
+                  class="w-full h-full object-cover"
+                />
+                <span class="absolute bottom-2 left-2 bg-crimson/90 text-white text-[10px] font-bold px-2 py-0.5 rounded-md">
+                  Ukuran Spesial
+                </span>
+              </div>
               <div class="flex items-center justify-between gap-2 mb-1">
                 <span class="font-fredoka font-bold text-lg text-crimson">Mochi Cheesecake</span>
                 <span class="bg-crimson text-white font-bold text-xs px-2.5 py-1 rounded-lg">Rp65.000</span>
               </div>
-              <p class="text-xs text-cocoaLight leading-relaxed mt-1.5">Menu spesial dengan tekstur kenyal dan saus manis yang kaya rasa.</p>
+              <p class="text-xs text-cocoaLight leading-relaxed mt-1">Menu spesial dengan tekstur kenyal dan saus manis yang kaya rasa.</p>
             </div>
           </div>
         </div>
       </div>
-
       <!-- Filter Kategori Rasa -->
       <div class="flex flex-wrap items-center justify-center gap-2.5 mb-8" id="category-filters">
         <button onclick="filterMenu('all')" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-2xl font-bold text-sm transition-all cursor-pointer bg-cocoa text-vanilla shadow-sm">
@@ -476,15 +523,12 @@
           🍓 Buah Segar
         </button>
       </div>
-
       <!-- Grid Kartu Menu Interaktif (Di-render via JS) -->
       <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         <!-- Diisi dinamis oleh JavaScript -->
       </div>
-
     </div>
   </section>
-
   <!-- ==================== 4. FITUR INTERAKTIF ("ANTI-BOSAN") ==================== -->
   <section id="kuis-rasa" class="py-16 sm:py-24 bg-softcream/80 border-y border-cocoa/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -497,7 +541,6 @@
           Biar Gak Bingung Pilih Rasa & Paket
         </h2>
       </div>
-
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         
         <!-- 4A. KUIS "LAGI PENGEN RASA APA?" -->
@@ -511,7 +554,6 @@
               </h3>
             </div>
           </div>
-
           <div id="quiz-container" class="mt-6 space-y-6">
             <!-- Pertanyaan 1 -->
             <div>
@@ -534,7 +576,6 @@
                 </button>
               </div>
             </div>
-
             <!-- Pertanyaan 2 -->
             <div>
               <p class="font-bold text-sm text-cocoa mb-3 flex items-center gap-2">
@@ -550,17 +591,23 @@
                 </button>
               </div>
             </div>
-
             <!-- Area Hasil Kuis -->
             <div id="quiz-result-box" class="hidden bg-softcream rounded-2xl p-5 border-2 border-crimson/30 transition-all">
-              <div class="flex items-start justify-between gap-3">
-                <div>
-                  <span class="inline-block bg-crimson text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1.5">✨ Jodoh Cheesecuit Kamu!</span>
-                  <h4 id="quiz-rec-title" class="font-fredoka text-xl font-bold text-cocoa">Lotus Biscoff (Regular)</h4>
+              <div class="flex items-center gap-3.5">
+                <img
+                  id="quiz-rec-img"
+                  src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=300&q=80"
+                  onerror="handleImgError(this, 'Rekomendasi Cheesecuit')"
+                  alt="Rekomendasi Cheesecuit"
+                  class="w-20 h-20 rounded-2xl object-cover border border-cocoa/15 shrink-0 shadow-xs"
+                />
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="inline-block bg-crimson text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1">✨ Jodoh Cheesecuit Kamu!</span>
+                    <span id="quiz-rec-price" class="font-fredoka text-lg font-bold text-crimson shrink-0">Rp30.000</span>
+                  </div>
+                  <h4 id="quiz-rec-title" class="font-fredoka text-xl font-bold text-cocoa leading-tight">Lotus Biscoff (Regular)</h4>
                   <p id="quiz-rec-desc" class="text-xs sm:text-sm text-cocoaLight mt-1 leading-relaxed"></p>
-                </div>
-                <div class="text-right shrink-0">
-                  <span id="quiz-rec-price" class="font-fredoka text-lg font-bold text-crimson block">Rp38.000</span>
                 </div>
               </div>
               <div class="mt-4 flex flex-wrap items-center gap-2.5">
@@ -572,13 +619,11 @@
                 </button>
               </div>
             </div>
-
             <p id="quiz-hint" class="text-xs text-center text-cocoaLight italic">
               Pilih jawaban nomor 1 dan nomor 2 untuk melihat rekomendasi paling pas buatmu!
             </p>
           </div>
         </div>
-
         <!-- 4B. PAKET BUNDEL & HAMPERS BOGOR -->
         <div class="lg:col-span-6 bg-vanilla rounded-3xl p-6 sm:p-8 border border-cocoa/15 shadow-playful">
           <div class="flex items-start justify-between gap-3 mb-4">
@@ -592,37 +637,47 @@
               </div>
             </div>
             <span class="bg-cheddar text-cocoa font-extrabold text-xs px-3 py-1.5 rounded-xl shrink-0">
-              Hemat Rp9.000!
+              Diskon Rp5.000!
             </span>
           </div>
-
           <p class="text-sm text-cocoaLight mb-5">
-            Pilih <strong class="text-cocoa">3 Box Ukuran Regular</strong> bebas campur rasa cuma <strong class="text-crimson font-bold">Rp105.000</strong> <span class="line-through text-xs">(dari Rp114.000)</span>. Gratis kartu ucapan digital/cetak cantik buat oleh-oleh Bogor!
+            Bebas pilih <strong class="text-cocoa">3 Box varian & ukuran apa saja</strong>, otomatis dapat potongan <strong class="text-crimson font-bold">hemat Rp5.000</strong> plus gratis kartu ucapan cantik untuk oleh-oleh Bogor!
           </p>
-
           <form onsubmit="addBundleToCart(event)" class="space-y-3.5">
+            <!-- Pilihan Ukuran Paket -->
+            <div>
+              <label for="bundle-size-select" class="block text-xs font-bold text-cocoa mb-1">Pilih Ukuran untuk 3 Box Hampers</label>
+              <select
+                id="bundle-size-select"
+                onchange="updateBundlePricePreview()"
+                class="w-full rounded-xl bg-softcream border border-cocoa/15 px-3.5 py-2.5 text-sm font-bold text-cocoa focus:outline-none focus:border-cheddar"
+              >
+                <option value="Mini">3× Box Mini (8×8 cm) — Normal Rp75.000 → Hemat Rp70.000</option>
+                <option value="Regular" selected>3× Box Regular (16×7 cm) — Normal Rp90.000 → Hemat Rp85.000</option>
+                <option value="Big">3× Box Big (20×10 cm) — Normal Rp135.000 → Hemat Rp130.000</option>
+              </select>
+            </div>
             <!-- Pilihan 3 Box -->
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
               <div>
-                <label class="block text-xs font-bold text-cocoa mb-1">Box 1 (Regular)</label>
+                <label class="block text-xs font-bold text-cocoa mb-1">Varian Box 1</label>
                 <select id="bundle-box-1" class="w-full rounded-xl bg-softcream border border-cocoa/15 px-3 py-2.5 text-sm font-semibold text-cocoa focus:outline-none focus:border-cheddar">
                   <!-- Diisi JS -->
                 </select>
               </div>
               <div>
-                <label class="block text-xs font-bold text-cocoa mb-1">Box 2 (Regular)</label>
+                <label class="block text-xs font-bold text-cocoa mb-1">Varian Box 2</label>
                 <select id="bundle-box-2" class="w-full rounded-xl bg-softcream border border-cocoa/15 px-3 py-2.5 text-sm font-semibold text-cocoa focus:outline-none focus:border-cheddar">
                   <!-- Diisi JS -->
                 </select>
               </div>
               <div>
-                <label class="block text-xs font-bold text-cocoa mb-1">Box 3 (Regular)</label>
+                <label class="block text-xs font-bold text-cocoa mb-1">Varian Box 3</label>
                 <select id="bundle-box-3" class="w-full rounded-xl bg-softcream border border-cocoa/15 px-3 py-2.5 text-sm font-semibold text-cocoa focus:outline-none focus:border-cheddar">
                   <!-- Diisi JS -->
                 </select>
               </div>
             </div>
-
             <!-- Kartu Ucapan Digital -->
             <div>
               <label for="bundle-card-msg" class="block text-xs font-bold text-cocoa mb-1">
@@ -635,20 +690,18 @@
                 class="w-full rounded-2xl bg-softcream border border-cocoa/15 px-3.5 py-2.5 text-sm text-cocoa placeholder:text-cocoaLight/60 focus:outline-none focus:border-cheddar"
               ></textarea>
             </div>
-
             <button
               type="submit"
+              id="bundle-submit-btn"
               class="w-full bg-crimson hover:bg-crimson/90 active:scale-[0.99] text-white font-bold text-sm sm:text-base py-3.5 px-6 rounded-2xl shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
             >
-              <span>🎁 Masukkan Paket Hampers (Rp105.000) ke Keranjang</span>
+              <span>🎁 Masukkan Paket Hampers (Rp85.000) ke Keranjang</span>
             </button>
           </form>
         </div>
-
       </div>
     </div>
   </section>
-
   <!-- ==================== 5. CERITA SINGKAT & TIPS PENYIMPANAN ==================== -->
   <section id="tentang-kami" class="py-16 sm:py-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -663,6 +716,19 @@
             <h2 class="font-fredoka text-3xl sm:text-4xl font-bold text-cocoa mb-4 leading-tight">
               Dari Favorit Blok M, Kini Lebih Dekat di Hati Warga Bogor
             </h2>
+            <!-- Foto Suasana Sajian Cheesecuit -->
+            <div class="relative h-44 sm:h-52 rounded-2xl overflow-hidden mb-5 border border-cocoa/10 shadow-xs">
+              <img
+                src="https://images.unsplash.com/photo-1524351199678-941a58a3df50?auto=format&fit=crop&w=900&q=85"
+                onerror="handleImgError(this, 'Cheesecuit Love Cheese Bogor')"
+                alt="Sajian Cheesecuit Lumer Love Cheese"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-cocoa/60 via-transparent to-transparent"></div>
+              <span class="absolute bottom-3 left-3 bg-vanilla/95 text-cocoa text-xs font-bold px-3 py-1 rounded-full shadow-xs">
+                🧀 Homemade Cream Cheese Sejak 2019
+              </span>
+            </div>
             <p class="text-cocoaLight leading-relaxed text-sm sm:text-base mb-4">
               Berawal dari misi menghadirkan dessert keju kekinian yang tetap terjangkau sejak <strong class="text-cocoa">2019</strong>, Love Cheese tumbuh menjadi favorit penggemar cheesecuit dan kini menyapa warga Bogor langsung di area <strong class="text-cocoa">Pasar Jambu Dua</strong>.
             </p>
@@ -670,7 +736,6 @@
               Kami percaya kebahagiaan sederhana bisa datang dari sekotak cheesecuit dingin dengan cream cheese lembut, remahan biskuit renyah, dan topping melimpah—tanpa harus bikin kantong bolong.
             </p>
           </div>
-
           <div class="mt-8 pt-6 border-t border-cocoa/10 flex items-center gap-4">
             <div class="bg-vanilla px-4 py-3 rounded-2xl border border-cocoa/10 text-center">
               <span class="font-fredoka text-2xl font-bold text-crimson block">2019</span>
@@ -686,11 +751,9 @@
             </div>
           </div>
         </div>
-
         <!-- Cara Menikmati & Menyimpan -->
         <div class="lg:col-span-6 bg-cocoa text-vanilla rounded-3xl p-7 sm:p-10 shadow-playful flex flex-col justify-between relative overflow-hidden">
           <div class="absolute -right-12 -bottom-12 w-52 h-52 bg-cheddar/10 rounded-full pointer-events-none"></div>
-
           <div>
             <span class="inline-block text-xs font-bold uppercase tracking-wider text-cocoa bg-cheddar px-3.5 py-1.5 rounded-full mb-4">
               Tips Biar Makin Nikmat
@@ -698,7 +761,6 @@
             <h2 class="font-fredoka text-3xl sm:text-4xl font-bold text-vanilla mb-6 leading-tight">
               Cara Menikmati & Menyimpan Cheesecuit
             </h2>
-
             <div class="space-y-5">
               <!-- Tip 1 -->
               <div class="bg-white/10 backdrop-blur-xs rounded-2xl p-5 border border-white/10 flex items-start gap-4">
@@ -712,7 +774,6 @@
                   </p>
                 </div>
               </div>
-
               <!-- Tip 2 -->
               <div class="bg-white/10 backdrop-blur-xs rounded-2xl p-5 border border-white/10 flex items-start gap-4">
                 <div class="w-12 h-12 rounded-2xl bg-crimson text-white flex items-center justify-center text-2xl shrink-0">
@@ -727,16 +788,13 @@
               </div>
             </div>
           </div>
-
           <div class="mt-6 text-xs text-vanilla/70 flex items-center gap-2">
             <span>💡</span> Hindari menyimpan di freezer agar biskuit tidak terlalu keras saat disendok.
           </div>
         </div>
-
       </div>
     </div>
   </section>
-
   <!-- ==================== 7. LOKASI CABANG PASAR JAMBU DUA ==================== -->
   <section id="lokasi-jambu-dua" class="py-16 sm:py-24 bg-softcream/70 border-t border-cocoa/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -756,11 +814,9 @@
                 <span id="store-status-text">Mengecek jam operasional...</span>
               </span>
             </div>
-
             <h2 class="font-fredoka text-3xl sm:text-4xl font-bold text-cocoa leading-tight">
               Mampir ke Love Cheese Pasar Jambu Dua
             </h2>
-
             <div class="space-y-4 text-sm sm:text-base">
               <div class="flex items-start gap-3.5">
                 <span class="w-10 h-10 rounded-2xl bg-softcream flex items-center justify-center text-xl shrink-0">🏪</span>
@@ -769,7 +825,6 @@
                   <p class="text-cocoaLight">Area Pasar Jambu Dua, RT.02/RW.04, Bantarjati, Kec. Bogor Utara, Kota Bogor.</p>
                 </div>
               </div>
-
               <div class="flex items-start gap-3.5">
                 <span class="w-10 h-10 rounded-2xl bg-softcream flex items-center justify-center text-xl shrink-0">🕙</span>
                 <div>
@@ -778,7 +833,6 @@
                 </div>
               </div>
             </div>
-
             <div class="pt-3 flex flex-col sm:flex-row gap-3.5">
               <a
                 href="https://www.google.com/maps/search/?api=1&query=Pasar+Jambu+Dua+Bantarjati+Bogor+Utara"
@@ -788,7 +842,6 @@
               >
                 <span>🗺️ Buka Google Maps</span>
               </a>
-
               <a
                 href="https://wa.me/6282144912188?text=Halo%20Love%20Cheese%20Cabang%20Pasar%20Jambu%20Dua%20Bogor!%20Saya%20mau%20tanya%20stok%20cheesecuit%20hari%20ini%20%F0%9F%A7%80"
                 target="_blank"
@@ -799,7 +852,6 @@
               </a>
             </div>
           </div>
-
           <!-- Kartu Peta Visual Estetik Bogor -->
           <div class="lg:col-span-5">
             <div class="bg-softcream rounded-3xl p-5 border border-cocoa/10 relative overflow-hidden">
@@ -811,14 +863,11 @@
                 
                 <path d="M210 -10 Q 195 130, 225 270" stroke="#FFFDF7" stroke-width="20" fill="none" />
                 <path d="M210 -10 Q 195 130, 225 270" stroke="#E5D4B3" stroke-width="2" stroke-dasharray="8 6" fill="none" />
-
                 <!-- Blok Area -->
                 <rect x="35" y="35" width="130" height="90" rx="16" fill="#EBD9B9" opacity="0.6" />
                 <text x="100" y="85" text-anchor="middle" fill="#6B4631" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="bold">Bantarjati • Bogor Utara</text>
-
                 <rect x="260" y="45" width="110" height="80" rx="16" fill="#EBD9B9" opacity="0.6" />
                 <text x="315" y="90" text-anchor="middle" fill="#6B4631" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="bold">Area Pasar Jambu Dua</text>
-
                 <!-- Pin Lokasi Love Cheese -->
                 <g transform="translate(205, 118)">
                   <circle cx="0" cy="25" r="18" fill="#D92B3A" fill-opacity="0.2" />
@@ -826,7 +875,6 @@
                   <circle cx="0" cy="-2" r="13" fill="#F4B41A" />
                   <text x="0" y="3" text-anchor="middle" font-size="14">🧀</text>
                 </g>
-
                 <!-- Label Pin -->
                 <rect x="115" y="32" width="180" height="32" rx="12" fill="#3B2314" />
                 <text x="205" y="52" text-anchor="middle" fill="#FFFDF7" font-family="Fredoka, sans-serif" font-size="13" font-weight="bold">Love Cheese Jambu Dua</text>
@@ -836,13 +884,10 @@
               </p>
             </div>
           </div>
-
         </div>
       </div>
-
     </div>
   </section>
-
   <!-- ==================== FOOTER ==================== -->
   <footer class="bg-cocoa text-vanilla pt-14 pb-24 sm:pb-14">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -857,7 +902,6 @@
           <p class="font-bold text-cheddar text-sm mb-1">Love Cheese — Cabang Pasar Jambu Dua, Bogor</p>
           <p class="text-sm text-vanilla/80 italic">"Dessert enak ga perlu mahal."</p>
         </div>
-
         <!-- Kontak & Sosmed -->
         <div>
           <h4 class="font-fredoka text-lg font-bold text-cheddar mb-3">Hubungi & Ikuti Kami</h4>
@@ -878,7 +922,6 @@
             </li>
           </ul>
         </div>
-
         <!-- Navigasi Cepat -->
         <div>
           <h4 class="font-fredoka text-lg font-bold text-cheddar mb-3">Navigasi Cepat</h4>
@@ -889,16 +932,13 @@
             <a href="#lokasi-jambu-dua" class="hover:text-cheddar transition-colors">Lokasi Jambu Dua</a>
           </div>
         </div>
-
       </div>
-
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-vanilla/65">
         <p>© <span id="current-year">2026</span> Love Cheese — Cabang Pasar Jambu Dua, Bogor. Hak Cipta Dilindungi.</p>
         <p>Dibuat dengan 🧀 & ❤️ untuk pencinta dessert Bogor.</p>
       </div>
     </div>
   </footer>
-
   <!-- ==================== FLOATING CART BUTTON (MOBILE) ==================== -->
   <div id="mobile-floating-cart" class="fixed bottom-4 inset-x-4 z-30 sm:hidden hidden">
     <button
@@ -912,7 +952,6 @@
       <span class="font-fredoka text-lg" id="floating-cart-total">Rp0</span>
     </button>
   </div>
-
   <!-- ==================== TOAST NOTIFICATION ==================== -->
   <div
     id="toast-notif"
@@ -924,10 +963,8 @@
       <p class="text-vanilla/90" id="toast-msg">Item masuk ke keranjang.</p>
     </div>
   </div>
-
   <!-- ==================== 6. KERANJANG BELANJA & CHECKOUT WHATSAPP DRAWER ==================== -->
   <div id="cart-drawer-backdrop" onclick="toggleCart(false)" class="fixed inset-0 bg-cocoa/60 backdrop-blur-xs z-50 hidden transition-opacity"></div>
-
   <aside
     id="cart-drawer"
     aria-label="Keranjang Belanja"
@@ -950,7 +987,6 @@
         ✕
       </button>
     </div>
-
     <!-- Isi Keranjang & Form Checkout (Scrollable) -->
     <div class="flex-1 overflow-y-auto p-5 space-y-6">
       
@@ -958,11 +994,9 @@
       <div id="cart-items-container" class="space-y-3">
         <!-- Diisi via JavaScript -->
       </div>
-
       <!-- Form Data Pembeli (Muncul jika keranjang tidak kosong) -->
       <div id="checkout-form-section" class="hidden space-y-4 pt-4 border-t border-cocoa/10">
         <h4 class="font-fredoka text-lg font-bold text-cocoa">Detail Pengambilan / Pengiriman</h4>
-
         <!-- Metode Pengambilan -->
         <div>
           <label class="block text-xs font-bold text-cocoa mb-1.5">Metode Pesanan</label>
@@ -989,7 +1023,6 @@
             </button>
           </div>
         </div>
-
         <!-- Nama Pembeli -->
         <div>
           <label for="buyer-name" class="block text-xs font-bold text-cocoa mb-1">Nama Pembeli <span class="text-crimson">*</span></label>
@@ -1000,7 +1033,6 @@
             class="w-full rounded-xl bg-softcream border border-cocoa/15 px-3.5 py-2.5 text-sm text-cocoa focus:outline-none focus:border-cheddar"
           />
         </div>
-
         <!-- Alamat / Estimasi Jam Ambil -->
         <div>
           <label id="address-label" for="buyer-address" class="block text-xs font-bold text-cocoa mb-1">Estimasi Jam Ambil di Gerai</label>
@@ -1011,7 +1043,6 @@
             class="w-full rounded-xl bg-softcream border border-cocoa/15 px-3.5 py-2.5 text-sm text-cocoa focus:outline-none focus:border-cheddar"
           />
         </div>
-
         <!-- Catatan Tambahan -->
         <div>
           <label for="buyer-notes" class="block text-xs font-bold text-cocoa mb-1">Catatan Tambahan (Opsional)</label>
@@ -1022,14 +1053,11 @@
             class="w-full rounded-xl bg-softcream border border-cocoa/15 px-3.5 py-2.5 text-sm text-cocoa focus:outline-none focus:border-cheddar"
           />
         </div>
-
         <p id="checkout-error" class="hidden text-xs font-bold text-crimson bg-crimson/10 p-2.5 rounded-xl">
           ⚠️ Mohon isi Nama Pembeli terlebih dahulu sebelum lanjut ke WhatsApp.
         </p>
       </div>
-
     </div>
-
     <!-- Footer Drawer (Total & Tombol Checkout WA) -->
     <div id="cart-drawer-footer" class="hidden p-5 bg-softcream border-t border-cocoa/10 space-y-3">
       <div class="flex items-center justify-between">
@@ -1051,17 +1079,28 @@
       </button>
     </div>
   </aside>
-
   <!-- ==================== JAVASCRIPT LOGIC ==================== -->
   <script>
-    // 1. DATA MENU & HARGA UKURAN
+    // Helper fallback gambar otomatis jika URL foto gagal dimuat
+    function handleImgError(imgEl, labelText) {
+      imgEl.onerror = null;
+      const encoded = encodeURIComponent(labelText || 'Love Cheese Bogor');
+      imgEl.src = `https://placehold.co/600x420/FAF3E0/3B2314?text=${encoded}`;
+    }
+
+    // 1. DATA MENU & HARGA UKURAN TERBARU
     const SIZE_PRICES = {
-      Mini: 30000,
-      Regular: 38000,
-      Big: 60000,
+      Mini: 25000,
+      Regular: 30000,
+      Big: 45000,
       Special: 65000
     };
-
+    const SIZE_DIMENSIONS = {
+      Mini: '8 × 8 cm',
+      Regular: '16 × 7 cm',
+      Big: '20 × 10 cm',
+      Special: 'Ukuran Spesial'
+    };
     const MENU_ITEMS = [
       {
         id: 'lotus-biscoff',
@@ -1070,9 +1109,7 @@
         isBestSeller: true,
         isSpecial: false,
         desc: 'Aroma karamel kayu manis khas biskuit Biscoff yang berpadu dengan cream cheese lembut.',
-        topColor: '#C87332',
-        dripColor: '#D98643',
-        accentEmoji: '🍪',
+        image: 'https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=700&q=80',
         badgeText: 'Best Seller'
       },
       {
@@ -1082,9 +1119,7 @@
         isBestSeller: true,
         isSpecial: false,
         desc: 'Pecinta keju sejati wajib merapat—gurihnya berlapis dan bikin puas.',
-        topColor: '#F4B41A',
-        dripColor: '#F9C94E',
-        accentEmoji: '🧀',
+        image: 'https://images.unsplash.com/photo-1524351199678-941a58a3df50?auto=format&fit=crop&w=700&q=80',
         badgeText: 'Best Seller'
       },
       {
@@ -1094,9 +1129,7 @@
         isBestSeller: false,
         isSpecial: false,
         desc: 'Kombinasi cokelat pekat dan keju lumer yang manisnya seimbang.',
-        topColor: '#5C3317',
-        dripColor: '#7A4622',
-        accentEmoji: '🍫',
+        image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80',
         badgeText: 'Favorit'
       },
       {
@@ -1106,9 +1139,7 @@
         isBestSeller: false,
         isSpecial: false,
         desc: 'Cokelat pekat dengan lapisan krim keju lembut.',
-        topColor: '#361D10',
-        dripColor: '#4D2B1A',
-        accentEmoji: '🤎',
+        image: 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80',
         badgeText: 'Rich Choco'
       },
       {
@@ -1118,9 +1149,7 @@
         isBestSeller: false,
         isSpecial: false,
         desc: 'Pilihan creamy klasik dengan sentuhan kopi dan kakao.',
-        topColor: '#8B5A2B',
-        dripColor: '#A67241',
-        accentEmoji: '☕',
+        image: 'https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=700&q=80',
         badgeText: 'Klasik'
       },
       {
@@ -1130,9 +1159,7 @@
         isBestSeller: false,
         isSpecial: false,
         desc: 'Kelembutan krim keju berpadu renyahnya biskuit Oreo.',
-        topColor: '#2C2C2C',
-        dripColor: '#474747',
-        accentEmoji: '🖤',
+        image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=80',
         badgeText: 'Crunchy'
       },
       {
@@ -1142,9 +1169,7 @@
         isBestSeller: false,
         isSpecial: false,
         desc: 'Segarnya rasa buah stroberi yang menyeimbangkan kelembutan krim keju.',
-        topColor: '#E13B56',
-        dripColor: '#F25C74',
-        accentEmoji: '🍓',
+        image: 'https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=80',
         badgeText: 'Segar'
       },
       {
@@ -1154,9 +1179,7 @@
         isBestSeller: false,
         isSpecial: false,
         desc: 'Manis-segar selai blueberry dengan krim keju lumer.',
-        topColor: '#4F469C',
-        dripColor: '#6B62BA',
-        accentEmoji: '🫐',
+        image: 'https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=700&q=80',
         badgeText: 'Fruity'
       },
       {
@@ -1166,68 +1189,36 @@
         isBestSeller: true,
         isSpecial: true,
         desc: 'Tekstur mochi kenyal dengan saus manis yang kaya rasa.',
-        topColor: '#F7E7CE',
-        dripColor: '#F4B41A',
-        accentEmoji: '🍡',
+        image: 'https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=700&q=80',
         badgeText: 'Menu Spesial'
       }
     ];
-
     // State aplikasi
     let selectedSizes = {};
     MENU_ITEMS.forEach(item => {
       selectedSizes[item.id] = item.isSpecial ? 'Special' : 'Regular';
     });
-
     let currentFilter = 'all';
     let cart = [];
     let deliveryMethod = 'Ambil di Gerai Pasar Jambu Dua';
-
     // Format Rupiah
     function formatRupiah(num) {
       return 'Rp' + num.toLocaleString('id-ID');
     }
-
-    // 2. RENDER KATALOG MENU
-    function createDessertSVG(item) {
-      return `
-        <svg viewBox="0 0 220 125" class="w-full h-32 mx-auto drop-shadow-xs" xmlns="http://www.w3.org/2000/svg">
-          <!-- Alas lembut -->
-          <ellipse cx="110" cy="112" rx="85" ry="9" fill="#EBD8B7" />
-          <!-- Box -->
-          <rect x="35" y="34" width="150" height="75" rx="14" fill="#FFFFFF" stroke="#E8D7B9" stroke-width="2" />
-          <!-- Layer Biskuit Bawah -->
-          <rect x="41" y="88" width="138" height="16" rx="6" fill="#C98A4B" />
-          <!-- Layer Cream Cheese -->
-          <rect x="41" y="64" width="138" height="25" rx="4" fill="#FFF8E7" />
-          <!-- Layer Biskuit Tengah -->
-          <rect x="41" y="52" width="138" height="13" rx="4" fill="#D99B5E" />
-          <!-- Topping Lumer Sesuai Varian -->
-          <path d="M38 38 C38 26, 182 26, 182 38 L182 52 C174 52, 172 64, 164 64 C156 64, 154 52, 144 52 C134 52, 132 68, 122 68 C112 68, 110 52, 98 52 C86 52, 84 62, 74 62 C64 62, 62 52, 38 52 Z" fill="${item.topColor}" />
-          <!-- Highlight Cream / Saus -->
-          <path d="M55 34 Q 110 26 165 34" stroke="${item.dripColor}" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.75" />
-          <!-- Lingkaran Ikon Varian -->
-          <circle cx="110" cy="24" r="16" fill="#FFFDF7" stroke="#F4B41A" stroke-width="2" />
-          <text x="110" y="30" text-anchor="middle" font-size="16">${item.accentEmoji}</text>
-        </svg>
-      `;
-    }
-
+    // 2. RENDER KATALOG MENU DENGAN FOTO ASLI KUE
     function renderMenu() {
       const grid = document.getElementById('menu-grid');
       const filtered = MENU_ITEMS.filter(item => {
         if (currentFilter === 'all') return true;
         return item.categories.includes(currentFilter);
       });
-
       grid.innerHTML = filtered.map(item => {
         const activeSize = selectedSizes[item.id];
         const price = SIZE_PRICES[activeSize];
-
+        const dimLabel = SIZE_DIMENSIONS[activeSize];
         const badgeHTML = item.isBestSeller
-          ? `<span class="bg-crimson text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-xs">❤️ ${item.badgeText}</span>`
-          : `<span class="bg-cheddar/35 text-cocoa text-[11px] font-bold px-3 py-1 rounded-full">${item.badgeText}</span>`;
-
+          ? `<span class="bg-crimson text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-md">❤️ ${item.badgeText}</span>`
+          : `<span class="bg-cheddar text-cocoa text-[11px] font-bold px-3 py-1 rounded-full shadow-md">${item.badgeText}</span>`;
         const sizeSelectorHTML = item.isSpecial
           ? `<div class="bg-vanilla border border-cocoa/10 rounded-xl py-2 px-3 text-center text-xs font-bold text-cocoa">
                Ukuran Spesial • Porsi Puas
@@ -1247,30 +1238,41 @@
                  </button>
                `).join('')}
              </div>`;
-
         return `
-          <article class="bg-softcream rounded-3xl p-5 border border-cocoa/10 shadow-card hover:shadow-playful transition-all flex flex-col justify-between">
+          <article class="bg-softcream rounded-3xl overflow-hidden border border-cocoa/10 shadow-card hover:shadow-playful transition-all flex flex-col justify-between group">
             <div>
-              <!-- Top Row Badge & Harga -->
-              <div class="flex items-center justify-between gap-2 mb-3">
-                ${badgeHTML}
-                <span class="font-fredoka font-bold text-lg text-crimson">${formatRupiah(price)}</span>
+              <!-- Foto Asli Kue -->
+              <div class="relative h-48 sm:h-52 w-full overflow-hidden bg-vanilla">
+                <img
+                  src="${item.image}"
+                  onerror="handleImgError(this, '${item.name}')"
+                  alt="${item.name} - Love Cheese Bogor"
+                  loading="lazy"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-cocoa/55 via-transparent to-transparent"></div>
+                <div class="absolute top-3 left-3">
+                  ${badgeHTML}
+                </div>
+                <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+                  <span class="bg-cocoa/80 backdrop-blur-xs text-vanilla text-[11px] font-semibold px-2.5 py-1 rounded-lg">
+                    📏 ${dimLabel}
+                  </span>
+                  <span class="bg-vanilla text-crimson font-fredoka font-bold text-base px-3 py-0.5 rounded-xl shadow-sm">
+                    ${formatRupiah(price)}
+                  </span>
+                </div>
               </div>
-
-              <!-- Ilustrasi SVG -->
-              <div class="my-1">
-                ${createDessertSVG(item)}
-              </div>
-
               <!-- Nama & Deskripsi -->
-              <h3 class="font-fredoka text-xl font-bold text-cocoa mt-2">${item.name}</h3>
-              <p class="text-xs sm:text-sm text-cocoaLight leading-relaxed mt-1 mb-4">
-                ${item.desc}
-              </p>
+              <div class="p-5 pb-3">
+                <h3 class="font-fredoka text-xl font-bold text-cocoa">${item.name}</h3>
+                <p class="text-xs sm:text-sm text-cocoaLight leading-relaxed mt-1">
+                  ${item.desc}
+                </p>
+              </div>
             </div>
-
             <!-- Pemilih Ukuran & Tombol Tambah -->
-            <div class="space-y-3 pt-3 border-t border-cocoa/10">
+            <div class="px-5 pb-5 space-y-3 pt-3 border-t border-cocoa/10">
               ${sizeSelectorHTML}
               <button
                 type="button"
@@ -1284,7 +1286,6 @@
         `;
       }).join('');
     }
-
     function filterMenu(category) {
       currentFilter = category;
       document.querySelectorAll('.filter-btn').forEach(btn => {
@@ -1296,36 +1297,28 @@
       });
       renderMenu();
     }
-
     function changeItemSize(itemId, size) {
       selectedSizes[itemId] = size;
       renderMenu();
     }
-
     // 3. KUIS "LAGI PENGEN RASA APA?"
     let quizAnswers = { q1: null, q2: null };
-
     function selectQuizAnswer(qNum, val, btnEl) {
       quizAnswers['q' + qNum] = val;
-
       document.querySelectorAll('.quiz-opt-' + qNum).forEach(el => {
         el.classList.remove('border-crimson', 'bg-cheddar/25');
         el.classList.add('border-cocoa/10', 'bg-softcream/60');
       });
-
       btnEl.classList.remove('border-cocoa/10', 'bg-softcream/60');
       btnEl.classList.add('border-crimson', 'bg-cheddar/25');
-
       if (quizAnswers.q1 && quizAnswers.q2) {
         showQuizRecommendation();
       }
     }
-
     function showQuizRecommendation() {
       const { q1, q2 } = quizAnswers;
       let recItem = MENU_ITEMS[0];
       let reason = '';
-
       if (q1 === 'karamel') {
         recItem = MENU_ITEMS.find(i => i.id === 'lotus-biscoff');
         reason = 'Perpaduan karamel kayu manis Lotus Biscoff dan cream cheese lembut bakal bikin mood kamu langsung naik!';
@@ -1345,14 +1338,13 @@
           : MENU_ITEMS.find(i => i.id === 'blueberry');
         reason = 'Rasa buah manis-segar yang menyeimbangkan cream cheese lembut, anti-enek dan menyegarkan!';
       }
-
       const recSize = q2 === 'metime' ? 'Regular' : 'Big';
       const recPrice = SIZE_PRICES[recSize];
-
+      document.getElementById('quiz-rec-img').src = recItem.image;
+      document.getElementById('quiz-rec-img').alt = recItem.name;
       document.getElementById('quiz-rec-title').textContent = `${recItem.name} (${recSize})`;
       document.getElementById('quiz-rec-desc').textContent = reason;
       document.getElementById('quiz-rec-price').textContent = formatRupiah(recPrice);
-
       const addBtn = document.getElementById('quiz-add-btn');
       addBtn.onclick = () => {
         addToCart({
@@ -1362,11 +1354,9 @@
           note: 'Rekomendasi Kuis Rasa'
         });
       };
-
       document.getElementById('quiz-hint').classList.add('hidden');
       document.getElementById('quiz-result-box').classList.remove('hidden');
     }
-
     function resetQuiz() {
       quizAnswers = { q1: null, q2: null };
       document.querySelectorAll('.quiz-opt-1, .quiz-opt-2').forEach(el => {
@@ -1376,14 +1366,12 @@
       document.getElementById('quiz-result-box').classList.add('hidden');
       document.getElementById('quiz-hint').classList.remove('hidden');
     }
-
     // 4. PAKET BUNDEL & HAMPERS BOGOR
     function populateBundleSelects() {
       const regularVariants = MENU_ITEMS.filter(i => !i.isSpecial);
       const optionsHTML = regularVariants
         .map(v => `<option value="${v.name}">${v.name}</option>`)
         .join('');
-
       ['bundle-box-1', 'bundle-box-2', 'bundle-box-3'].forEach((id, idx) => {
         const sel = document.getElementById(id);
         sel.innerHTML = optionsHTML;
@@ -1391,35 +1379,42 @@
           sel.selectedIndex = idx;
         }
       });
+      updateBundlePricePreview();
     }
-
+    function getBundlePrice(size) {
+      // Total 3 box dikurangi diskon hemat Rp5.000
+      return (SIZE_PRICES[size] * 3) - 5000;
+    }
+    function updateBundlePricePreview() {
+      const size = document.getElementById('bundle-size-select').value;
+      const bundlePrice = getBundlePrice(size);
+      const btn = document.getElementById('bundle-submit-btn');
+      btn.innerHTML = `<span>🎁 Masukkan Paket Hampers (${formatRupiah(bundlePrice)}) ke Keranjang</span>`;
+    }
     function addBundleToCart(e) {
       e.preventDefault();
+      const size = document.getElementById('bundle-size-select').value;
+      const bundlePrice = getBundlePrice(size);
       const b1 = document.getElementById('bundle-box-1').value;
       const b2 = document.getElementById('bundle-box-2').value;
       const b3 = document.getElementById('bundle-box-3').value;
       const cardMsg = document.getElementById('bundle-card-msg').value.trim();
-
-      const bundleDetail = `Isi: ${b1}, ${b2}, ${b3}` + (cardMsg ? ` | Kartu Ucapan: "${cardMsg}"` : '');
-      const uniqueKey = `bundle-${b1}-${b2}-${b3}-${cardMsg}`;
-
+      const bundleDetail = `Ukuran: ${size} | Isi: ${b1}, ${b2}, ${b3}` + (cardMsg ? ` | Kartu Ucapan: "${cardMsg}"` : '');
+      const uniqueKey = `bundle-${size}-${b1}-${b2}-${b3}-${cardMsg}`;
       addToCart({
         key: uniqueKey,
-        name: 'Paket Hampers Bogor (3 Box Regular)',
-        price: 105000,
+        name: `Paket Hampers Bogor (3 Box ${size})`,
+        price: bundlePrice,
         note: bundleDetail
       });
-
       document.getElementById('bundle-card-msg').value = '';
     }
-
     // 5. KERANJANG BELANJA & TOAST
     function addMenuToCart(itemId) {
       const item = MENU_ITEMS.find(i => i.id === itemId);
       const size = selectedSizes[itemId];
       const price = SIZE_PRICES[size];
       const labelSize = item.isSpecial ? 'Spesial' : size;
-
       addToCart({
         key: `${item.id}-${size}`,
         name: `${item.name} (${labelSize})`,
@@ -1427,7 +1422,6 @@
         note: ''
       });
     }
-
     function addToCart(product) {
       const existing = cart.find(c => c.key === product.key);
       if (existing) {
@@ -1438,7 +1432,6 @@
       updateCartUI();
       showToast('Masuk Keranjang!', `${product.name} ditambahkan.`);
     }
-
     function updateQty(index, delta) {
       cart[index].qty += delta;
       if (cart[index].qty <= 0) {
@@ -1446,22 +1439,18 @@
       }
       updateCartUI();
     }
-
     function removeCartItem(index) {
       cart.splice(index, 1);
       updateCartUI();
     }
-
     function updateCartUI() {
       const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
       const totalPrice = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-
       // Update badge navbar
       document.getElementById('nav-cart-count').textContent = totalQty;
       const dot = document.getElementById('nav-cart-dot');
       if (totalQty > 0) dot.classList.remove('hidden');
       else dot.classList.add('hidden');
-
       // Update floating cart mobile
       const mobileFloat = document.getElementById('mobile-floating-cart');
       if (totalQty > 0) {
@@ -1471,12 +1460,10 @@
       } else {
         mobileFloat.classList.add('hidden');
       }
-
       // Render isi drawer
       const container = document.getElementById('cart-items-container');
       const formSec = document.getElementById('checkout-form-section');
       const footerSec = document.getElementById('cart-drawer-footer');
-
       if (cart.length === 0) {
         container.innerHTML = `
           <div class="text-center py-12 px-4 bg-softcream/60 rounded-3xl border border-cocoa/10">
@@ -1492,11 +1479,9 @@
         footerSec.classList.add('hidden');
         return;
       }
-
       formSec.classList.remove('hidden');
       footerSec.classList.remove('hidden');
       document.getElementById('cart-total-price').textContent = formatRupiah(totalPrice);
-
       container.innerHTML = cart.map((item, idx) => `
         <div class="bg-softcream rounded-2xl p-3.5 border border-cocoa/10 flex items-start justify-between gap-3">
           <div class="flex-1 min-w-0">
@@ -1504,7 +1489,6 @@
             ${item.note ? `<p class="text-[11px] text-cocoaLight mt-0.5 break-words">${item.note}</p>` : ''}
             <p class="text-xs font-bold text-crimson mt-1">${formatRupiah(item.price)} / box</p>
           </div>
-
           <div class="flex flex-col items-end gap-2 shrink-0">
             <button onclick="removeCartItem(${idx})" aria-label="Hapus item" class="text-[11px] text-cocoaLight hover:text-crimson font-semibold cursor-pointer">
               Hapus
@@ -1518,7 +1502,6 @@
         </div>
       `).join('');
     }
-
     function toggleCart(open) {
       const drawer = document.getElementById('cart-drawer');
       const backdrop = document.getElementById('cart-drawer-backdrop');
@@ -1532,14 +1515,12 @@
         document.body.style.overflow = '';
       }
     }
-
     function setDeliveryMethod(method) {
       deliveryMethod = method;
       const btnPickup = document.getElementById('method-pickup');
       const btnDelivery = document.getElementById('method-delivery');
       const addrLabel = document.getElementById('address-label');
       const addrInput = document.getElementById('buyer-address');
-
       if (method.includes('Ambil')) {
         btnPickup.className = 'method-btn p-3 rounded-2xl border-2 border-cheddar bg-cheddar/20 text-left transition-all cursor-pointer';
         btnDelivery.className = 'method-btn p-3 rounded-2xl border-2 border-cocoa/10 bg-softcream text-left transition-all cursor-pointer';
@@ -1552,70 +1533,56 @@
         addrInput.placeholder = 'Contoh: Jl. Pajajaran Indah V No. 12, Bogor Timur';
       }
     }
-
     // 6. CHECKOUT WHATSAPP TERFORMAT OTOMATIS
     function checkoutWhatsApp() {
       const name = document.getElementById('buyer-name').value.trim();
       const addressOrTime = document.getElementById('buyer-address').value.trim();
       const notes = document.getElementById('buyer-notes').value.trim();
       const errorEl = document.getElementById('checkout-error');
-
       if (!name) {
         errorEl.classList.remove('hidden');
         document.getElementById('buyer-name').focus();
         return;
       }
       errorEl.classList.add('hidden');
-
       const totalPrice = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-
       let orderLines = cart.map((item, i) => {
         const sub = formatRupiah(item.price * item.qty);
         const notePart = item.note ? `\n   _${item.note}_` : '';
         return `${i + 1}. *${item.name}* x${item.qty} = ${sub}${notePart}`;
       }).join('\n');
-
       const message =
 `Halo *Love Cheese — Cabang Pasar Jambu Dua, Bogor*! 🧀❤️
 Saya mau pesan cheesecuit lewat website:
-
 *Daftar Pesanan:*
 ${orderLines}
-
 *Total Estimasi:* ${formatRupiah(totalPrice)}
-
 *Data Pemesan:*
 • Nama: ${name}
 • Metode: ${deliveryMethod}
 • ${deliveryMethod.includes('Ambil') ? 'Jam Ambil' : 'Alamat Kirim'}: ${addressOrTime || '-'}
 • Catatan: ${notes || '-'}
-
 Mohon info ketersediaan stok & pembayarannya ya kak. Terima kasih! 🙏`;
-
       const waUrl = `https://wa.me/6282144912188?text=${encodeURIComponent(message)}`;
       window.open(waUrl, '_blank', 'noopener,noreferrer');
     }
-
     // Toast Notification Helper
     let toastTimeout;
     function showToast(title, msg) {
       const toast = document.getElementById('toast-notif');
       document.getElementById('toast-title').textContent = title;
       document.getElementById('toast-msg').textContent = msg;
-
       toast.classList.remove('translate-x-[120%]');
       clearTimeout(toastTimeout);
       toastTimeout = setTimeout(() => {
         toast.classList.add('translate-x-[120%]');
       }, 2600);
     }
-
     // Mobile Navigation Toggle
     function toggleMobileMenu() {
       const menu = document.getElementById('mobile-menu');
       menu.classList.toggle('hidden');
     }
-
     // 7. INDIKATOR STATUS BUKA/TUTUP CABANG JAMBU DUA (10.00 - 22.00 WIB)
     function updateStoreStatus() {
       // Ambil waktu saat ini di zona Asia/Jakarta (WIB)
@@ -1623,11 +1590,9 @@ Mohon info ketersediaan stok & pembayarannya ya kak. Terima kasih! 🙏`;
       const wibString = now.toLocaleString('en-US', { timeZone: 'Asia/Jakarta' });
       const wibDate = new Date(wibString);
       const hour = wibDate.getHours();
-
       const badge = document.getElementById('store-status-badge');
       const dot = document.getElementById('store-status-dot');
       const text = document.getElementById('store-status-text');
-
       if (hour >= 10 && hour < 22) {
         badge.className = 'inline-flex items-center gap-2 text-xs font-bold px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800';
         dot.className = 'w-2 h-2 rounded-full bg-emerald-500 animate-pulse';
@@ -1638,7 +1603,6 @@ Mohon info ketersediaan stok & pembayarannya ya kak. Terima kasih! 🙏`;
         text.textContent = 'Sedang Tutup • Buka Kembali Pukul 10.00 WIB';
       }
     }
-
     // Inisialisasi saat halaman dimuat
     window.addEventListener('DOMContentLoaded', () => {
       renderMenu();
