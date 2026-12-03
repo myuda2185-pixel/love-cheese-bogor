@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LOVE CHEESE — Jurnal Rasa & Spesialis Cheesecuit Lumer</title>
-  
+
   <!-- Impor Google Fonts: Playfair Display (Serif Editorial) & Plus Jakarta Sans (Sans-Serif Modern) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,13 +20,13 @@
       --bg-card: #FFFFFF;         /* Putih bersih untuk kontras kartu */
       --ink-black: #111111;       /* Hitam pekat untuk teks utama & garis border */
       --ink-muted: #4A4A4A;       /* Abu-abu gelap untuk teks sekunder/caption */
-      
+
       --border-hairline: 1px solid var(--ink-black);
       --border-thick: 2px solid var(--ink-black);
-      
+
       --font-serif: 'Playfair Display', Georgia, serif;
       --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      
+
       --container-max: 1200px;
       --transition-smooth: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     }
@@ -66,8 +66,12 @@
       text-decoration: none;
     }
 
-    button {
+    button, select {
       font-family: inherit;
+      color: var(--ink-black);
+    }
+
+    button {
       cursor: pointer;
       border: none;
       background: none;
@@ -142,7 +146,9 @@
       padding-top: 12px;
       display: flex;
       justify-content: center;
-      gap: 36px;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 28px;
     }
 
     .main-nav a {
@@ -167,6 +173,22 @@
 
     .main-nav a:hover::after {
       width: 100%;
+    }
+
+    .cart-trigger-btn {
+      padding: 8px 16px;
+      background-color: var(--bg-yellow);
+      border: var(--border-thick);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      transition: var(--transition-smooth);
+    }
+
+    .cart-trigger-btn:hover {
+      background-color: var(--ink-black);
+      color: var(--bg-yellow);
     }
 
     /* ==========================================================================
@@ -253,7 +275,6 @@
       box-shadow: 4px 4px 0px var(--ink-black);
     }
 
-    /* Kartu Editorial Pengganti Foto di Kolom Kanan Hero */
     .hero-visual {
       padding: 40px 24px 40px 40px;
       display: flex;
@@ -296,7 +317,6 @@
       margin-bottom: 18px;
     }
 
-    /* Diagram Susunan Lapisan Cheesecuit */
     .layer-diagram {
       border: var(--border-hairline);
       margin-bottom: 22px;
@@ -440,7 +460,6 @@
       font-size: 1.025rem;
     }
 
-    /* Drop Cap ala majalah klasik */
     .drop-cap::first-letter {
       float: left;
       font-family: var(--font-serif);
@@ -497,7 +516,6 @@
       border-bottom: var(--border-thick);
     }
 
-    /* Banner Panduan Harga Ukuran */
     .pricing-banner {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -568,7 +586,6 @@
       color: var(--bg-cream);
     }
 
-    /* Grid Majalah dengan border rapat */
     .menu-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -662,7 +679,7 @@
 
     .menu-price {
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.85rem;
       white-space: nowrap;
       background-color: var(--bg-cream);
       padding: 3px 8px;
@@ -679,17 +696,47 @@
       color: var(--ink-black);
     }
 
-    .menu-order-link {
-      display: inline-flex;
+    .menu-action-bar {
+      display: flex;
+      gap: 8px;
       align-items: center;
-      justify-content: space-between;
-      width: 100%;
+      flex-wrap: wrap;
       padding-top: 12px;
       border-top: var(--border-hairline);
+    }
+
+    .size-select {
+      padding: 8px 10px;
+      border: var(--border-hairline);
+      background-color: var(--bg-cream);
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .mochi-fixed-label {
       font-size: 0.8rem;
       font-weight: 700;
+      background-color: var(--bg-cream);
+      border: var(--border-hairline);
+      padding: 7px 10px;
+    }
+
+    .add-to-cart-btn {
+      margin-left: auto;
+      padding: 8px 14px;
+      background-color: var(--ink-black);
+      color: var(--bg-cream);
+      font-size: 0.78rem;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.06em;
+      border: var(--border-hairline);
+      transition: var(--transition-smooth);
+    }
+
+    .add-to-cart-btn:hover {
+      background-color: var(--bg-card);
+      color: var(--ink-black);
     }
 
     /* ==========================================================================
@@ -786,7 +833,143 @@
     }
 
     /* ==========================================================================
-       9. ANIMASI SCROLL REVEAL (IntersectionObserver)
+       9. KERANJANG BELANJA DRAWER (Slide-over Cart)
+       ========================================================================== */
+    .cart-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 17, 17, 0.45);
+      z-index: 190;
+      display: none;
+    }
+
+    .cart-backdrop.is-open {
+      display: block;
+    }
+
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: -440px;
+      width: 100%;
+      max-width: 420px;
+      height: 100vh;
+      background-color: var(--bg-cream);
+      border-left: var(--border-thick);
+      z-index: 200;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: right 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .cart-drawer.is-open {
+      right: 0;
+    }
+
+    .cart-drawer-header,
+    .cart-drawer-footer {
+      padding: 20px;
+      background-color: var(--bg-card);
+      border-bottom: var(--border-hairline);
+    }
+
+    .cart-drawer-footer {
+      border-bottom: none;
+      border-top: var(--border-thick);
+    }
+
+    .cart-drawer-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .cart-drawer-header h3 {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 900;
+    }
+
+    .cart-close-btn {
+      font-size: 1.6rem;
+      line-height: 1;
+      padding: 2px 8px;
+      border: var(--border-hairline);
+      background-color: var(--bg-cream);
+    }
+
+    .cart-items-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px 20px;
+    }
+
+    .cart-empty {
+      font-size: 0.925rem;
+      color: var(--ink-muted);
+      border: 1px dashed var(--ink-black);
+      padding: 18px;
+      background-color: var(--bg-card);
+    }
+
+    .cart-item-row {
+      border: var(--border-hairline);
+      background-color: var(--bg-card);
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .cart-item-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .cart-item-meta {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    .cart-qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .cart-qty-controls button {
+      width: 26px;
+      height: 26px;
+      border: var(--border-hairline);
+      background-color: var(--bg-yellow);
+      font-weight: 700;
+    }
+
+    .cart-qty-value {
+      font-weight: 700;
+      min-width: 18px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    .cart-total-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1.05rem;
+      margin-bottom: 14px;
+    }
+
+    .cart-checkout-btn {
+      width: 100%;
+      justify-content: center;
+    }
+
+    /* ==========================================================================
+       10. ANIMASI SCROLL REVEAL (IntersectionObserver)
        ========================================================================== */
     .reveal {
       opacity: 0;
@@ -801,7 +984,7 @@
     }
 
     /* ==========================================================================
-       10. RESPONSIVE DESIGN (Tablet & Mobile)
+       11. RESPONSIVE DESIGN (Tablet & Mobile)
        ========================================================================== */
     @media (max-width: 960px) {
       .hero-grid {
@@ -848,7 +1031,7 @@
 
     @media (max-width: 600px) {
       .main-nav {
-        gap: 18px;
+        gap: 16px;
       }
 
       .main-nav a {
@@ -898,6 +1081,9 @@
         <a href="#cerita-kami">Cerita Kami</a>
         <a href="#menu-cheesecuit">Menu Cheesecuit</a>
         <a href="#paket-lokasi">Paket &amp; Lokasi</a>
+        <button id="open-cart-btn" class="cart-trigger-btn" type="button" aria-label="Buka Keranjang">
+          Keranjang (<span id="cart-count">0</span>)
+        </button>
       </nav>
     </div>
   </header>
@@ -913,18 +1099,18 @@
               Lapisan Keju <em>Lumer</em> di Atas Biskuit Renyah yang Tak Pernah Gagal.
             </h1>
             <p class="hero-subheadline">
-              Perpaduan krim keju premium yang lembut dan gurih dengan susunan biskuit renyah beraroma mentega. Tersedia dalam 14 pilihan rasa favorit untuk setiap suasana.
+              Perpaduan krim keju premium yang lembut dan gurih dengan susunan biskuit renyah beraroma mentega. Pilih varian favorit Anda, masukkan ke keranjang, lalu checkout langsung via WhatsApp.
             </p>
           </div>
           <div>
             <a href="#menu-cheesecuit" class="btn-primary">
-              <span>Lihat 14 Varian Menu</span>
+              <span>Lihat Katalog Menu</span>
               <span>&rarr;</span>
             </a>
           </div>
         </div>
 
-        <!-- PENGGANTI FOTO UTAMA: KARTU ANATOMI LAPISAN & DAFTAR HARGA UKURAN -->
+        <!-- KARTU ANATOMI LAPISAN & DAFTAR HARGA UKURAN -->
         <div class="hero-visual reveal">
           <aside class="editorial-specimen-card" aria-label="Anatomi Lapisan dan Daftar Harga Ukuran">
             <div class="specimen-header">
@@ -958,7 +1144,7 @@
             </div>
 
             <div class="size-price-box">
-              <span class="size-price-label">Pilihan Ukuran Reguler (13 Varian):</span>
+              <span class="size-price-label">Pilihan Ukuran Reguler:</span>
               <div class="size-grid">
                 <div class="size-pill">
                   <strong>Mini</strong>
@@ -1015,10 +1201,10 @@
               Berawal dari eksperimen dapur rumahan untuk menciptakan hidangan penutup yang praktis namun berkelas, Love Cheese lahir dengan satu obsesi sederhana: menyempurnakan lapisan cheesecuit klasik. Setiap kotak disusun lapis demi lapis secara manual untuk memastikan rasio krim keju dan biskuit tetap presisi pada setiap sendokan.
             </p>
             <p>
-              Karena kami meracik produk tanpa bahan pengawet buatan, kesegaran bahan menjadi prioritas utama. Untuk <strong>varian non-buah</strong> (seperti Lotus Biscoff, Double Cheese, maupun cokelat), produk bertahan hingga <strong>20 jam di suhu ruang</strong> dan <strong>48 jam di dalam kulkas</strong>.
+              Karena kami meracik produk tanpa bahan pengawet buatan, kesegaran bahan menjadi prioritas utama. Untuk <strong>varian non-buah</strong>, produk bertahan hingga <strong>20 jam di suhu ruang</strong> dan <strong>48 jam di dalam kulkas</strong>.
             </p>
             <p>
-              Sementara itu, untuk <strong>varian buah segar</strong> (Strawberry Cheese, Blueberry Cheese, Mix Fruit, dan Strawberry), potongan buah asli menjaga kesegaran optimal hingga <strong>12 jam di suhu ruang</strong> dan <strong>24 jam di dalam kulkas</strong>.
+              Sementara itu, untuk <strong>varian buah segar</strong>, kesegaran optimal terjaga hingga <strong>12 jam di suhu ruang</strong> dan <strong>24 jam di dalam kulkas</strong>.
             </p>
           </div>
         </div>
@@ -1030,13 +1216,13 @@
       <div class="container">
         <div class="section-header-bar reveal">
           <div>
-            <span class="section-label">Bagian II &bull; 14 Pilihan Rasa</span>
+            <span class="section-label">Bagian II &bull; Kurasi Rasa</span>
             <h2 class="section-title">Katalog Menu Cheesecuit</h2>
           </div>
 
           <!-- Tombol Filter Kategori -->
           <div class="filter-bar" role="tablist" aria-label="Filter kategori menu">
-            <button class="filter-btn active" data-filter="semua">Semua (14)</button>
+            <button class="filter-btn active" data-filter="semua">Semua</button>
             <button class="filter-btn" data-filter="klasik">Klasik &amp; Keju</button>
             <button class="filter-btn" data-filter="cokelat">Cokelat</button>
             <button class="filter-btn" data-filter="buah">Buah</button>
@@ -1068,7 +1254,7 @@
           </div>
         </div>
 
-        <!-- Grid Menu akan dirender otomatis dari array JavaScript di bawah -->
+        <!-- Grid Menu akan dirender otomatis dari array JavaScript -->
         <div class="menu-grid" id="menu-container"></div>
       </div>
     </section>
@@ -1094,11 +1280,10 @@
         <div>
           <div class="footer-brand">LOVE CHEESE.</div>
           <p class="footer-info" style="max-width: 38ch; margin-bottom: 24px; color: var(--ink-muted);">
-            Spesialis cheesecuit lumer dengan racikan krim keju premium. Tersedia ukuran Mini (25K), Reguler (30K), Besar (45K), dan Mochi Cheesecake (45K).
+            Spesialis cheesecuit lumer dengan racikan krim keju premium. Tambahkan varian ke keranjang atau hubungi kami langsung via WhatsApp.
           </p>
-          <!-- Tombol WhatsApp Utama -->
           <a id="wa-main-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
-            <span>Pesan via WhatsApp</span>
+            <span>Chat WhatsApp</span>
             <span>&#8599;</span>
           </a>
         </div>
@@ -1126,19 +1311,42 @@
     </div>
   </footer>
 
+  <!-- PANEL / DRAWER KERANJANG BELANJA -->
+  <aside id="cart-drawer" class="cart-drawer" aria-label="Keranjang Belanja">
+    <div class="cart-drawer-header">
+      <h3>Keranjang Pesanan</h3>
+      <button id="close-cart-btn" class="cart-close-btn" type="button" aria-label="Tutup Keranjang">&times;</button>
+    </div>
+
+    <div id="cart-items-list" class="cart-items-list">
+      <p class="cart-empty">Keranjang masih kosong. Pilih ukuran lalu klik <strong>+ Keranjang</strong> pada menu.</p>
+    </div>
+
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Estimasi Total</span>
+        <strong id="cart-total-price">Rp 0</strong>
+      </div>
+      <button id="checkout-wa-btn" class="btn-primary cart-checkout-btn" type="button">
+        <span>Checkout via WhatsApp</span>
+        <span>&rarr;</span>
+      </button>
+    </div>
+  </aside>
+  <div id="cart-backdrop" class="cart-backdrop"></div>
+
   <!-- ==========================================================================
-       JAVASCRIPT: DATA MENU, FILTER INTERAKTIF, WHATSAPP & SCROLL REVEAL
+       JAVASCRIPT: DATA MENU, FILTER, KERANJANG, CHECKOUT WHATSAPP & REVEAL
        ========================================================================== -->
   <script>
     // =========================================================================
-    // 1. PENGATURAN KONTAK WHATSAPP (Ganti nomor di bawah dengan nomor Anda)
-    // Gunakan format kode negara tanpa tanda '+' atau '0' di depan (contoh: 62812...)
+    // 1. PENGATURAN KONTAK WHATSAPP (Ganti dengan nomor WhatsApp bisnis Anda)
     // =========================================================================
     const WHATSAPP_NUMBER = "6281234567890";
 
     // =========================================================================
-    // 2. DATA KATALOG MENU CHEESECUIT (14 VARIAN LENGKAP)
-    // Kategori yang tersedia untuk filter: "klasik", "cokelat", "buah", "spesial"
+    // 2. DATA KATALOG MENU CHEESECUIT (Tambah/edit/hapus item di array ini)
+    // Kategori filter: "klasik", "cokelat", "buah", "spesial"
     // =========================================================================
     const menuItems = [
       {
@@ -1148,7 +1356,7 @@
         badge: "Best Seller",
         masaSimpan: "20j Ruang • 48j Kulkas",
         deskripsi: "Lapisan krim keju lumer berpadu selai karamel rempah Lotus Biscoff asli dan taburan biskuit renyah di atasnya.",
-        gambar: "Lotus Biscoff.jpeg"
+        gambar: "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=700&q=80"
       },
       {
         nama: "Double Cheese",
@@ -1157,7 +1365,7 @@
         badge: "Favorit Keju",
         masaSimpan: "20j Ruang • 48j Kulkas",
         deskripsi: "Ekstra krim keju signature dengan limpahan parutan keju cheddar gurih di setiap lapisan hingga ke permukaan.",
-        gambar: "Double cheese.jpeg"
+        gambar: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=80"
       },
       {
         nama: "Tiramisu",
@@ -1166,7 +1374,7 @@
         badge: "Pilihan Editor",
         masaSimpan: "20j Ruang • 48j Kulkas",
         deskripsi: "Biskuit dengan aroma kopi espresso lembut yang menyatu dengan krim keju mascarpone dan taburan bubuk kakao.",
-        gambar: "tiramisu.jpeg"
+        gambar: "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=700&q=80"
       },
       {
         nama: "Dark Choco",
@@ -1175,7 +1383,7 @@
         badge: "Pekat",
         masaSimpan: "20j Ruang • 48j Kulkas",
         deskripsi: "Racikan cokelat hitam premium berkarakter sedikit pahit yang mengimbangi kelembutan krim keju dingin.",
-        gambar: "Dark choco.jpeg"
+        gambar: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80"
       },
       {
         nama: "Chococrunchy",
@@ -1184,7 +1392,7 @@
         badge: "Renyah",
         masaSimpan: "20j Ruang • 48j Kulkas",
         deskripsi: "Saus cokelat malt renyah berbulir krispi di atas lapisan krim keju dan biskuit susu yang lembut.",
-        gambar: "Choco crunchy.jpeg"
+        gambar: "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=700&q=80"
       },
       {
         nama: "Milo",
@@ -1193,7 +1401,16 @@
         badge: "Nostalgia",
         masaSimpan: "20j Ruang • 48j Kulkas",
         deskripsi: "Taburan melimpah bubuk cokelat malt Milo di atas krim keju lumer yang menghadirkan rasa klasik favorit semua usia.",
-        gambar: "Milo.jpeg"
+        gambar: "https://images.unsplash.com/photo-1541783245831-57d6fb0926d3?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        nama: "Oreo Cheese",
+        kategori: "cokelat",
+        harga: "25K / 30K / 45K",
+        badge: "Favorit",
+        masaSimpan: "20j Ruang • 48j Kulkas",
+        deskripsi: "Perpaduan remahan biskuit Oreo hitam, krim keju tebal, serta taburan keju parut gurih di bagian atas.",
+        gambar: "https://images.unsplash.com/photo-1558326567-98ae2405596b?auto=format&fit=crop&w=700&q=80"
       },
       {
         nama: "Oreo",
@@ -1202,7 +1419,7 @@
         badge: "Klasik",
         masaSimpan: "20j Ruang • 48j Kulkas",
         deskripsi: "Krim keju vanila dingin dengan lapisan biskuit Oreo utuh dan remahan kukis cokelat yang melimpah.",
-        gambar: "Oreo.jpeg"
+        gambar: "https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=700&q=80"
       },
       {
         nama: "Strawberry Cheese",
@@ -1211,7 +1428,7 @@
         badge: "Segar",
         masaSimpan: "12j Ruang • 24j Kulkas",
         deskripsi: "Selai stroberi asam-manis segar dengan krim keju lembut dan taburan parutan keju cheddar gurih.",
-        gambar: "Strawberry cheese.jpeg"
+        gambar: "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80"
       },
       {
         nama: "Strawberry",
@@ -1220,7 +1437,7 @@
         badge: "Buah Asli",
         masaSimpan: "12j Ruang • 24j Kulkas",
         deskripsi: "Kombinasi murni krim keju lembut, biskuit susu, dan topping buah stroberi segar beraroma harum.",
-        gambar: "strawberry.jpeg"
+        gambar: "https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=700&q=80"
       },
       {
         nama: "Blueberry Cheese",
@@ -1229,7 +1446,16 @@
         badge: "Manis Asam",
         masaSimpan: "12j Ruang • 24j Kulkas",
         deskripsi: "Compote buah blueberry segar di atas krim keju lembut dengan sentuhan gurih keju parut.",
-        gambar: "blueberry.jpeg"
+        gambar: "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        nama: "Mix Fruit",
+        kategori: "buah",
+        harga: "25K / 30K / 45K",
+        badge: "Segar",
+        masaSimpan: "12j Ruang • 24j Kulkas",
+        deskripsi: "Paduan beragam potongan buah segar pilihan yang memberikan sensasi ringan dan menyegarkan di setiap suapan.",
+        gambar: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=80"
       },
       {
         nama: "Mochi Cheesecake",
@@ -1238,25 +1464,17 @@
         badge: "Edisi Spesial",
         masaSimpan: "20j Ruang • 48j Kulkas",
         deskripsi: "Sajian istimewa perpaduan kulit mochi kenyal lembut yang menyelimuti isian krim keju lumer dan remahan biskuit.",
-        gambar: "mochi cheesecake.jpeg"
+        gambar: "https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=700&q=80"
       }
     ];
 
     // =========================================================================
-    // 3. FUNGSI RENDER KARTU MENU & TAUTAN WHATSAPP OTOMATIS
+    // 3. RENDER KARTU MENU & FILTER KATEGORI
     // =========================================================================
     const menuContainer = document.getElementById("menu-container");
     const filterButtons = document.querySelectorAll(".filter-btn");
 
-    function createWhatsAppLink(productName = "", priceInfo = "") {
-      const text = productName
-        ? `Halo Love Cheese! Saya tertarik memesan varian *${productName}* (${priceInfo}). Mohon info ketersediaannya ya.`
-        : `Halo Love Cheese! Saya ingin bertanya mengenai menu dan ukuran Cheesecuit yang tersedia.`;
-      return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
-    }
-
-    // Set tombol WhatsApp utama di footer
-    document.getElementById("wa-main-btn").href = createWhatsAppLink();
+    document.getElementById("wa-main-btn").href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Halo Love Cheese! Saya ingin bertanya mengenai menu dan ukuran Cheesecuit yang tersedia.")}`;
 
     function renderMenu(filterCategory = "semua") {
       menuContainer.innerHTML = "";
@@ -1265,7 +1483,8 @@
         ? menuItems
         : menuItems.filter(item => item.kategori === filterCategory);
 
-      filteredItems.forEach((item) => {
+      filteredItems.forEach((item, index) => {
+        const isMochi = item.nama.toLowerCase().includes("mochi");
         const card = document.createElement("article");
         card.className = "menu-card reveal is-visible";
 
@@ -1283,10 +1502,17 @@
               </div>
               <p class="menu-desc">${item.deskripsi}</p>
             </div>
-            <a href="${createWhatsAppLink(item.nama, item.harga)}" target="_blank" rel="noopener noreferrer" class="menu-order-link">
-              <span>Pesan Varian Ini</span>
-              <span>&rarr;</span>
-            </a>
+            <div class="menu-action-bar">
+              ${isMochi
+                ? `<span class="mochi-fixed-label">Khusus: Rp 45.000</span>`
+                : `<select class="size-select" data-index="${index}" aria-label="Pilih ukuran ${item.nama}">
+                     <option value="Mini|25000">Mini (25K)</option>
+                     <option value="Reguler|30000" selected>Reguler (30K)</option>
+                     <option value="Besar|45000">Besar (45K)</option>
+                   </select>`
+              }
+              <button type="button" class="add-to-cart-btn" data-index="${index}">+ Keranjang</button>
+            </div>
           </div>
         `;
 
@@ -1294,10 +1520,8 @@
       });
     }
 
-    // Inisialisasi tampilan menu pertama kali
     renderMenu("semua");
 
-    // Event Listener untuk tombol filter kategori
     filterButtons.forEach((btn) => {
       btn.addEventListener("click", () => {
         filterButtons.forEach(b => b.classList.remove("active"));
@@ -1308,7 +1532,139 @@
     });
 
     // =========================================================================
-    // 4. ANIMASI SCROLL REVEAL (IntersectionObserver)
+    // 4. LOGIKA KERANJANG BELANJA & CHECKOUT WHATSAPP
+    // =========================================================================
+    let cart = [];
+
+    const cartDrawer = document.getElementById("cart-drawer");
+    const cartBackdrop = document.getElementById("cart-backdrop");
+    const openCartBtn = document.getElementById("open-cart-btn");
+    const closeCartBtn = document.getElementById("close-cart-btn");
+    const cartItemsList = document.getElementById("cart-items-list");
+    const cartCountEl = document.getElementById("cart-count");
+    const cartTotalPriceEl = document.getElementById("cart-total-price");
+    const checkoutWaBtn = document.getElementById("checkout-wa-btn");
+
+    function formatRupiah(num) {
+      return "Rp " + Number(num).toLocaleString("id-ID");
+    }
+
+    function toggleCart(open) {
+      cartDrawer.classList.toggle("is-open", open);
+      cartBackdrop.classList.toggle("is-open", open);
+    }
+
+    openCartBtn.addEventListener("click", () => toggleCart(true));
+    closeCartBtn.addEventListener("click", () => toggleCart(false));
+    cartBackdrop.addEventListener("click", () => toggleCart(false));
+
+    function addToCart(item, sizeLabel, unitPrice) {
+      const existing = cart.find(c => c.nama === item.nama && c.ukuran === sizeLabel);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({
+          nama: item.nama,
+          ukuran: sizeLabel,
+          hargaSatuan: unitPrice,
+          qty: 1
+        });
+      }
+      renderCart();
+    }
+
+    function updateQty(idx, delta) {
+      if (!cart[idx]) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) {
+        cart.splice(idx, 1);
+      }
+      renderCart();
+    }
+
+    function renderCart() {
+      const totalQty = cart.reduce((sum, i) => sum + i.qty, 0);
+      const totalPrice = cart.reduce((sum, i) => sum + (i.hargaSatuan * i.qty), 0);
+
+      cartCountEl.textContent = totalQty;
+      cartTotalPriceEl.textContent = formatRupiah(totalPrice);
+
+      if (cart.length === 0) {
+        cartItemsList.innerHTML = `<p class="cart-empty">Keranjang masih kosong. Pilih ukuran lalu klik <strong>+ Keranjang</strong> pada menu.</p>`;
+        return;
+      }
+
+      cartItemsList.innerHTML = cart.map((entry, idx) => `
+        <div class="cart-item-row">
+          <div>
+            <div class="cart-item-name">${entry.nama}</div>
+            <div class="cart-item-meta">${entry.ukuran} &bull; ${formatRupiah(entry.hargaSatuan)}</div>
+          </div>
+          <div class="cart-qty-controls">
+            <button type="button" onclick="updateQty(${idx}, -1)" aria-label="Kurangi jumlah">-</button>
+            <span class="cart-qty-value">${entry.qty}</span>
+            <button type="button" onclick="updateQty(${idx}, 1)" aria-label="Tambah jumlah">+</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    menuContainer.addEventListener("click", (e) => {
+      const btn = e.target.closest(".add-to-cart-btn");
+      if (!btn) return;
+
+      const idx = Number(btn.getAttribute("data-index"));
+      const activeFilter = document.querySelector(".filter-btn.active")?.getAttribute("data-filter") || "semua";
+      const visibleList = activeFilter === "semua"
+        ? menuItems
+        : menuItems.filter(item => item.kategori === activeFilter);
+
+      const item = visibleList[idx];
+      if (!item) return;
+
+      const isMochi = item.nama.toLowerCase().includes("mochi");
+      let sizeLabel = "Khusus";
+      let unitPrice = 45000;
+
+      if (!isMochi) {
+        const selectEl = menuContainer.querySelector(`.size-select[data-index="${idx}"]`);
+        if (selectEl) {
+          const [label, priceStr] = selectEl.value.split("|");
+          sizeLabel = label;
+          unitPrice = Number(priceStr);
+        }
+      }
+
+      addToCart(item, sizeLabel, unitPrice);
+      toggleCart(true);
+    });
+
+    checkoutWaBtn.addEventListener("click", () => {
+      if (cart.length === 0) {
+        alert("Keranjang kamu masih kosong. Tambahkan varian menu terlebih dahulu.");
+        return;
+      }
+
+      const lines = cart.map((entry, i) =>
+        `${i + 1}. *${entry.nama}* (${entry.ukuran}) x${entry.qty} = ${formatRupiah(entry.hargaSatuan * entry.qty)}`
+      );
+      const grandTotal = cart.reduce((sum, i) => sum + (i.hargaSatuan * i.qty), 0);
+
+      const pesan = [
+        "Halo Love Cheese! Saya mau checkout pesanan berikut:",
+        "",
+        ...lines,
+        "",
+        `*Estimasi Total: ${formatRupiah(grandTotal)}*`,
+        "Mohon konfirmasi ketersediaan dan pengiriman ya."
+      ].join("\n");
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(pesan)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    });
+
+    // =========================================================================
+    // 5. ANIMASI SCROLL REVEAL & TANGGAL OTOMATIS
     // =========================================================================
     const revealElements = document.querySelectorAll(".reveal");
 
@@ -1326,9 +1682,6 @@
 
     revealElements.forEach((el) => revealObserver.observe(el));
 
-    // =========================================================================
-    // 5. TANGGAL OTOMATIS PADA MASTHEAD MAJALAH
-    // =========================================================================
     const dateElement = document.getElementById("current-date");
     const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
     dateElement.textContent = new Date().toLocaleDateString('id-ID', options).toUpperCase();
